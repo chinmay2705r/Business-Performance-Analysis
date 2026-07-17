@@ -1,0 +1,1501 @@
+lead_id,source,industry,region,date,status,expected_value
+L1000,Cold Email,Retail,Latin America,2023-08-17,Lost,26770.57
+L1001,Website Inquiry,Media,Europe,2023-02-21,Converted,20928.44
+L1002,Referral,Education,Asia Pacific,2024-07-17,Converted,21313.29
+L1003,LinkedIn Outreach,Energy,Middle East,2024-05-16,Open,37667.45
+L1004,Website Inquiry,Logistics,Latin America,2024-04-02,Lost,35449.66
+L1005,Website Inquiry,Energy,North America,2023-10-13,Lost,19598.46
+L1006,Cold Email,Logistics,India,2023-07-29,Lost,15346.76
+L1007,Cold Email,Retail,Europe,2023-06-28,Converted,22981.26
+L1008,Industry Conference,Healthcare,Middle East,2025-05-14,Open,19055.59
+L1009,Partner Network,Logistics,Asia Pacific,2023-03-07,Open,6927.6
+L1010,Partner Network,Retail,North America,2023-03-03,Lost,18757.22
+L1011,Industry Conference,Retail,Europe,2023-07-11,Converted,19288.94
+L1012,Paid Ads,Healthcare,North America,2024-03-23,Converted,8608.85
+L1013,Referral,Manufacturing,Latin America,2024-04-21,Lost,20205.61
+L1014,Referral,Energy,India,2025-10-31,Lost,20045.94
+L1015,Referral,Finance,Asia Pacific,2023-02-24,Lost,28143.91
+L1016,Industry Conference,Finance,North America,2024-02-12,Lost,18291.08
+L1017,Webinar,Education,Middle East,2025-05-09,Open,25355.44
+L1018,LinkedIn Outreach,Education,Latin America,2024-03-27,Open,16652.86
+L1019,Paid Ads,Finance,Latin America,2025-07-08,Lost,16945.17
+L1020,Referral,Technology,Asia Pacific,2024-07-23,Open,26393.9
+L1021,Paid Ads,Finance,Latin America,2023-01-14,Lost,17552.1
+L1022,Website Inquiry,Education,Middle East,2023-11-23,Lost,21282.71
+L1023,Referral,Media,North America,2025-05-15,Lost,26867.89
+L1024,Website Inquiry,Education,Asia Pacific,2024-11-27,Open,25169.01
+L1025,LinkedIn Outreach,Technology,Latin America,2024-07-23,Converted,16780.43
+L1026,LinkedIn Outreach,Energy,Latin America,2023-11-15,Lost,37168.49
+L1027,LinkedIn Outreach,Finance,Middle East,2024-03-16,Open,8469.2
+L1028,Partner Network,Healthcare,India,2024-11-20,Open,2379.27
+L1029,Cold Email,Media,India,2023-07-29,Lost,29236.47
+L1030,LinkedIn Outreach,Retail,Latin America,2023-07-09,Open,24919.82
+L1031,Industry Conference,Technology,North America,2025-02-17,Lost,11701.19
+L1032,Industry Conference,Education,Asia Pacific,2023-07-18,Lost,23294.55
+L1033,LinkedIn Outreach,Healthcare,Latin America,2025-01-05,Converted,15560.21
+L1034,Website Inquiry,Logistics,Europe,2024-12-05,Converted,28178.56
+L1035,Referral,Manufacturing,Asia Pacific,2024-06-25,Converted,2801.02
+L1036,Referral,Finance,India,2023-03-30,Lost,19184.34
+L1037,Industry Conference,Manufacturing,Latin America,2025-07-29,Lost,16379.22
+L1038,Referral,Technology,Middle East,2023-09-13,Open,32498.58
+L1039,Cold Email,Logistics,Europe,2025-02-14,Open,6806.14
+L1040,Industry Conference,Logistics,Latin America,2023-06-11,Lost,22526.81
+L1041,Referral,Logistics,North America,2024-08-23,Open,29058.48
+L1042,Cold Email,Retail,Europe,2025-01-10,Lost,50968.28
+L1043,LinkedIn Outreach,Technology,Latin America,2024-01-29,Converted,16916.15
+L1044,Paid Ads,Energy,North America,2023-05-23,Lost,25942.26
+L1045,Website Inquiry,Manufacturing,Europe,2023-04-04,Open,7101.86
+L1046,Partner Network,Energy,North America,2024-04-11,Lost,21936.18
+L1047,Cold Email,Healthcare,North America,2024-08-15,Open,38507.82
+L1048,Referral,Real Estate,Europe,2023-06-13,Open,51213.49
+L1049,Industry Conference,Media,Europe,2024-04-21,Lost,27182.94
+L1050,Paid Ads,Media,North America,2023-07-26,Converted,8437.42
+L1051,Industry Conference,Energy,India,2025-02-17,Converted,41538.58
+L1052,Partner Network,Real Estate,Europe,2024-07-23,Converted,8485.1
+L1053,Webinar,Real Estate,Latin America,2025-07-17,Converted,11040.88
+L1054,LinkedIn Outreach,Finance,Asia Pacific,2025-01-17,Open,43277.08
+L1055,LinkedIn Outreach,Healthcare,Middle East,2023-11-30,Converted,21113.38
+L1056,Industry Conference,Technology,North America,2025-01-28,Lost,15894.78
+L1057,Website Inquiry,Real Estate,North America,2024-12-28,Lost,31043.24
+L1058,Webinar,Education,Middle East,2024-03-05,Lost,23942.1
+L1059,Webinar,Media,India,2024-06-30,Lost,36811.79
+L1060,Website Inquiry,Education,Middle East,2023-05-27,Lost,24510.24
+L1061,LinkedIn Outreach,Healthcare,Europe,2023-12-17,Lost,24797.56
+L1062,Partner Network,Real Estate,Middle East,2025-12-29,Converted,36169.46
+L1063,LinkedIn Outreach,Manufacturing,North America,2024-05-16,Lost,20963.11
+L1064,Webinar,Media,Middle East,2023-12-01,Lost,13295.37
+L1065,Website Inquiry,Finance,Asia Pacific,2025-08-04,Open,31930.73
+L1066,Industry Conference,Finance,Latin America,2025-02-16,Lost,18815.31
+L1067,Referral,Logistics,Europe,2024-07-06,Converted,25514.25
+L1068,Industry Conference,Retail,Middle East,2024-03-25,Lost,6115.17
+L1069,Website Inquiry,Real Estate,North America,2024-10-26,Converted,20516.52
+L1070,Cold Email,Healthcare,Latin America,2023-04-25,Converted,16514.7
+L1071,Referral,Media,Europe,2024-04-14,Lost,5987.54
+L1072,Partner Network,Retail,North America,2023-03-07,Lost,20856.77
+L1073,Webinar,Healthcare,India,2024-10-08,Converted,21226.57
+L1074,LinkedIn Outreach,Energy,Asia Pacific,2025-04-01,Open,26452.25
+L1075,Referral,Real Estate,India,2024-07-02,Converted,38189.46
+L1076,Referral,Technology,Asia Pacific,2023-05-16,Converted,35180.88
+L1077,Industry Conference,Technology,Middle East,2024-03-08,Lost,17149.93
+L1078,Industry Conference,Real Estate,Europe,2024-10-06,Lost,24203.1
+L1079,Cold Email,Logistics,Middle East,2024-03-11,Lost,28376.1
+L1080,LinkedIn Outreach,Logistics,Asia Pacific,2025-10-19,Converted,17417.21
+L1081,Website Inquiry,Technology,Asia Pacific,2025-03-21,Open,8975.02
+L1082,Cold Email,Manufacturing,Asia Pacific,2025-07-28,Lost,19690.75
+L1083,Website Inquiry,Media,Latin America,2023-10-20,Lost,38978.55
+L1084,Paid Ads,Technology,North America,2024-06-26,Lost,8705.32
+L1085,Referral,Manufacturing,Europe,2023-10-13,Lost,12515.48
+L1086,Industry Conference,Retail,Middle East,2024-05-20,Converted,14093.02
+L1087,Website Inquiry,Manufacturing,Middle East,2024-06-22,Open,12598.75
+L1088,Website Inquiry,Retail,India,2025-05-27,Converted,31111.79
+L1089,Industry Conference,Healthcare,Asia Pacific,2025-03-28,Open,15526.41
+L1090,Industry Conference,Education,Asia Pacific,2025-01-11,Lost,31526.56
+L1091,Paid Ads,Healthcare,Asia Pacific,2024-03-25,Open,22513.59
+L1092,Referral,Technology,Middle East,2023-10-11,Converted,7420.94
+L1093,Referral,Retail,India,2025-11-09,Open,17624.51
+L1094,Partner Network,Technology,North America,2025-10-07,Converted,35699.09
+L1095,Cold Email,Real Estate,Latin America,2023-07-06,Open,23823.16
+L1096,LinkedIn Outreach,Media,Europe,2023-04-07,Open,18355.42
+L1097,Referral,Finance,North America,2023-08-13,Open,39209.04
+L1098,Referral,Technology,Middle East,2023-11-10,Lost,11803.53
+L1099,Webinar,Media,Latin America,2023-11-24,Lost,15842.64
+L1100,Referral,Manufacturing,Latin America,2025-05-14,Lost,34053.01
+L1101,LinkedIn Outreach,Healthcare,Latin America,2023-05-11,Open,30793.48
+L1102,LinkedIn Outreach,Manufacturing,Asia Pacific,2025-02-27,Lost,11228.89
+L1103,Website Inquiry,Finance,Europe,2025-02-20,Open,27894.61
+L1104,Referral,Retail,Middle East,2025-08-16,Converted,15385.24
+L1105,Cold Email,Real Estate,Middle East,2025-12-19,Lost,5789.03
+L1106,Referral,Media,Latin America,2024-05-29,Lost,18551.63
+L1107,Partner Network,Real Estate,Middle East,2023-01-24,Converted,52835.15
+L1108,LinkedIn Outreach,Education,Europe,2023-08-23,Lost,36004.32
+L1109,Cold Email,Technology,Europe,2024-06-30,Lost,21460.23
+L1110,Webinar,Retail,India,2024-11-27,Lost,8369.1
+L1111,Industry Conference,Education,India,2023-08-17,Lost,5918.22
+L1112,Cold Email,Energy,North America,2024-08-24,Converted,22550.18
+L1113,LinkedIn Outreach,Technology,Europe,2025-06-09,Converted,26978.49
+L1114,LinkedIn Outreach,Manufacturing,Europe,2023-11-20,Open,31292.27
+L1115,Industry Conference,Healthcare,Europe,2025-07-18,Converted,29518.77
+L1116,Paid Ads,Media,India,2023-01-07,Converted,30777.06
+L1117,Industry Conference,Finance,Latin America,2024-06-23,Lost,25333.37
+L1118,Cold Email,Finance,Latin America,2025-10-22,Converted,38791.66
+L1119,Partner Network,Manufacturing,Middle East,2024-01-01,Open,16496.68
+L1120,Website Inquiry,Logistics,Latin America,2025-11-05,Converted,22374.43
+L1121,Referral,Finance,Asia Pacific,2023-08-06,Converted,7440.36
+L1122,Cold Email,Media,India,2024-09-03,Lost,16303.89
+L1123,Paid Ads,Manufacturing,Europe,2025-11-05,Lost,35517.31
+L1124,Referral,Retail,Latin America,2024-02-12,Lost,30287.98
+L1125,Industry Conference,Finance,India,2023-11-10,Open,4453.11
+L1126,LinkedIn Outreach,Real Estate,Latin America,2025-02-04,Converted,54789.93
+L1127,Cold Email,Manufacturing,North America,2023-11-27,Converted,23855.09
+L1128,Referral,Media,Europe,2025-12-22,Lost,24086.99
+L1129,Website Inquiry,Real Estate,North America,2023-01-02,Open,15732.7
+L1130,Partner Network,Technology,Europe,2024-10-25,Lost,17673.58
+L1131,LinkedIn Outreach,Technology,India,2025-09-27,Lost,23718.43
+L1132,Industry Conference,Finance,Middle East,2023-02-09,Lost,29433.0
+L1133,Partner Network,Real Estate,Latin America,2023-08-18,Lost,25940.74
+L1134,Paid Ads,Healthcare,Latin America,2025-01-13,Converted,16429.5
+L1135,LinkedIn Outreach,Technology,Asia Pacific,2024-09-21,Lost,13189.7
+L1136,Website Inquiry,Healthcare,North America,2024-05-05,Open,12677.52
+L1137,Referral,Retail,Latin America,2023-04-29,Open,36888.16
+L1138,Paid Ads,Manufacturing,India,2024-05-08,Lost,34706.77
+L1139,Paid Ads,Education,Middle East,2023-06-11,Converted,28087.07
+L1140,Cold Email,Media,India,2023-06-25,Converted,36756.54
+L1141,Webinar,Manufacturing,North America,2025-09-22,Lost,20592.96
+L1142,Cold Email,Media,Asia Pacific,2023-05-22,Open,33234.84
+L1143,Industry Conference,Real Estate,Latin America,2025-12-26,Lost,28818.1
+L1144,Referral,Retail,India,2023-09-15,Lost,33679.82
+L1145,Partner Network,Energy,Europe,2023-09-20,Lost,11942.43
+L1146,Referral,Finance,Middle East,2025-08-31,Open,3970.99
+L1147,Webinar,Media,India,2023-12-05,Open,25150.37
+L1148,Partner Network,Media,Middle East,2024-06-26,Lost,18210.23
+L1149,Industry Conference,Real Estate,Latin America,2025-12-16,Lost,5088.36
+L1150,Referral,Healthcare,Europe,2025-05-16,Converted,39805.18
+L1151,LinkedIn Outreach,Manufacturing,Asia Pacific,2024-03-09,Lost,34754.76
+L1152,LinkedIn Outreach,Energy,Asia Pacific,2024-02-16,Lost,26275.96
+L1153,Website Inquiry,Logistics,Europe,2024-09-30,Open,13655.37
+L1154,Referral,Finance,Middle East,2025-03-28,Converted,7225.32
+L1155,Paid Ads,Education,Latin America,2025-02-03,Lost,5036.07
+L1156,Cold Email,Logistics,India,2025-06-16,Open,16237.66
+L1157,LinkedIn Outreach,Manufacturing,Europe,2025-11-25,Converted,31002.42
+L1158,Website Inquiry,Finance,North America,2025-07-13,Lost,18314.25
+L1159,Website Inquiry,Media,Middle East,2023-09-05,Converted,28261.01
+L1160,Industry Conference,Education,Asia Pacific,2024-05-22,Lost,28969.35
+L1161,Cold Email,Healthcare,Europe,2024-04-05,Open,30777.2
+L1162,Webinar,Energy,Asia Pacific,2023-05-12,Open,6407.34
+L1163,Website Inquiry,Healthcare,Middle East,2024-11-23,Open,14360.8
+L1164,Paid Ads,Retail,Asia Pacific,2023-02-13,Lost,27998.46
+L1165,Webinar,Real Estate,Europe,2024-04-16,Converted,44065.28
+L1166,LinkedIn Outreach,Finance,Middle East,2024-03-27,Lost,38028.57
+L1167,Paid Ads,Healthcare,North America,2023-01-15,Lost,25586.35
+L1168,Referral,Logistics,Europe,2023-05-26,Lost,40014.49
+L1169,Partner Network,Real Estate,India,2023-05-01,Open,25486.75
+L1170,Website Inquiry,Healthcare,Latin America,2024-04-13,Open,8555.43
+L1171,Webinar,Technology,Europe,2023-05-19,Lost,30516.7
+L1172,Webinar,Retail,Middle East,2023-03-06,Open,38676.34
+L1173,Partner Network,Manufacturing,Latin America,2024-11-07,Lost,50821.87
+L1174,Partner Network,Energy,Europe,2023-05-26,Open,15986.31
+L1175,LinkedIn Outreach,Retail,North America,2025-11-18,Lost,11208.92
+L1176,Referral,Real Estate,North America,2024-05-02,Open,33283.23
+L1177,Website Inquiry,Technology,India,2024-07-24,Lost,27156.16
+L1178,Referral,Finance,Asia Pacific,2025-09-21,Converted,25925.93
+L1179,Industry Conference,Logistics,Latin America,2024-03-14,Lost,40291.87
+L1180,LinkedIn Outreach,Energy,Middle East,2023-09-28,Lost,33218.52
+L1181,Paid Ads,Energy,Middle East,2025-08-26,Lost,28450.41
+L1182,Industry Conference,Retail,Asia Pacific,2024-05-12,Converted,17115.54
+L1183,Webinar,Real Estate,North America,2025-08-26,Converted,31887.3
+L1184,Referral,Finance,North America,2025-04-13,Lost,10931.94
+L1185,Webinar,Media,Europe,2024-01-25,Open,25449.71
+L1186,Paid Ads,Technology,India,2023-07-13,Converted,21612.53
+L1187,Website Inquiry,Media,Latin America,2023-07-18,Open,8293.45
+L1188,Industry Conference,Logistics,India,2025-06-01,Open,27196.09
+L1189,Partner Network,Finance,India,2024-12-26,Lost,16005.78
+L1190,Referral,Finance,Europe,2025-05-17,Lost,26862.93
+L1191,Cold Email,Technology,India,2025-04-21,Converted,12730.35
+L1192,Website Inquiry,Education,Asia Pacific,2025-08-14,Converted,33383.61
+L1193,Referral,Media,Europe,2023-04-21,Open,47446.48
+L1194,Website Inquiry,Healthcare,Asia Pacific,2023-07-21,Lost,10934.35
+L1195,Referral,Energy,Europe,2023-05-05,Lost,12720.7
+L1196,Referral,Education,India,2025-04-04,Converted,9832.29
+L1197,Referral,Healthcare,Asia Pacific,2024-11-25,Converted,19631.06
+L1198,Paid Ads,Real Estate,Asia Pacific,2023-08-12,Converted,26653.27
+L1199,Cold Email,Technology,Asia Pacific,2024-05-24,Converted,30924.63
+L1200,Paid Ads,Real Estate,Europe,2024-01-28,Open,25194.99
+L1201,Website Inquiry,Energy,Middle East,2024-01-25,Lost,30455.45
+L1202,LinkedIn Outreach,Manufacturing,India,2025-07-07,Lost,21210.77
+L1203,Cold Email,Healthcare,Asia Pacific,2023-10-15,Converted,15902.0
+L1204,Website Inquiry,Education,Latin America,2025-05-14,Open,12906.46
+L1205,Referral,Healthcare,Middle East,2024-01-11,Lost,20018.54
+L1206,Industry Conference,Healthcare,Latin America,2024-07-24,Lost,13090.78
+L1207,LinkedIn Outreach,Technology,India,2025-08-05,Open,26249.73
+L1208,Industry Conference,Real Estate,India,2024-05-26,Lost,13212.92
+L1209,Industry Conference,Media,Asia Pacific,2023-06-04,Lost,16858.94
+L1210,Referral,Manufacturing,Asia Pacific,2025-06-26,Open,36795.43
+L1211,Referral,Technology,Europe,2023-07-20,Open,38534.78
+L1212,Partner Network,Logistics,Middle East,2023-04-14,Open,37939.63
+L1213,Website Inquiry,Technology,Middle East,2023-01-31,Lost,21395.47
+L1214,Referral,Energy,Asia Pacific,2023-07-11,Open,16257.45
+L1215,Paid Ads,Manufacturing,India,2024-04-29,Lost,28270.36
+L1216,Referral,Finance,Asia Pacific,2023-12-07,Lost,13371.86
+L1217,Industry Conference,Logistics,India,2025-04-12,Converted,31680.19
+L1218,Paid Ads,Retail,India,2025-09-21,Open,15457.63
+L1219,LinkedIn Outreach,Technology,Asia Pacific,2025-09-12,Converted,19580.01
+L1220,Referral,Healthcare,North America,2024-03-13,Open,32029.93
+L1221,Referral,Media,Middle East,2025-04-01,Open,7009.14
+L1222,LinkedIn Outreach,Finance,Latin America,2023-05-01,Lost,15822.96
+L1223,Referral,Technology,India,2023-12-04,Lost,26533.41
+L1224,Industry Conference,Technology,India,2025-02-15,Lost,29419.26
+L1225,Referral,Education,North America,2023-01-05,Lost,27061.99
+L1226,Cold Email,Education,Latin America,2025-03-10,Converted,19450.57
+L1227,Paid Ads,Finance,Europe,2024-06-27,Lost,33628.8
+L1228,Partner Network,Real Estate,North America,2025-07-20,Converted,12661.96
+L1229,Industry Conference,Education,Latin America,2024-08-07,Open,12350.98
+L1230,LinkedIn Outreach,Healthcare,North America,2025-05-16,Converted,26402.83
+L1231,Industry Conference,Logistics,India,2025-09-23,Open,11852.81
+L1232,Cold Email,Retail,Middle East,2023-11-14,Open,48250.01
+L1233,Website Inquiry,Manufacturing,North America,2024-01-24,Open,16073.54
+L1234,Referral,Retail,Europe,2024-08-30,Lost,33319.42
+L1235,Webinar,Retail,Asia Pacific,2024-03-21,Converted,10684.01
+L1236,Website Inquiry,Manufacturing,Latin America,2023-04-30,Lost,43256.2
+L1237,Referral,Education,North America,2023-05-05,Lost,22162.96
+L1238,Website Inquiry,Finance,North America,2024-10-04,Open,15834.55
+L1239,Website Inquiry,Manufacturing,Europe,2023-04-28,Lost,18738.57
+L1240,Webinar,Energy,Middle East,2023-04-13,Converted,14464.78
+L1241,Partner Network,Real Estate,North America,2025-09-03,Converted,19551.63
+L1242,Partner Network,Logistics,North America,2025-10-26,Converted,11059.01
+L1243,Referral,Media,Middle East,2025-12-23,Lost,16113.14
+L1244,Website Inquiry,Education,Europe,2023-11-19,Lost,33004.47
+L1245,Website Inquiry,Real Estate,Latin America,2023-04-27,Converted,24495.45
+L1246,Referral,Manufacturing,Latin America,2025-11-06,Open,12516.43
+L1247,LinkedIn Outreach,Energy,North America,2023-06-14,Converted,19907.15
+L1248,Partner Network,Media,Middle East,2024-01-16,Converted,38751.97
+L1249,Referral,Logistics,North America,2023-05-21,Converted,17130.24
+L1250,Cold Email,Logistics,Asia Pacific,2023-05-20,Lost,11779.55
+L1251,LinkedIn Outreach,Education,Latin America,2024-04-26,Lost,28885.25
+L1252,Referral,Manufacturing,India,2025-04-06,Converted,5293.56
+L1253,LinkedIn Outreach,Real Estate,Asia Pacific,2023-09-03,Lost,18962.84
+L1254,Paid Ads,Finance,North America,2024-05-19,Lost,40420.25
+L1255,Partner Network,Real Estate,Europe,2023-03-23,Open,19610.91
+L1256,Paid Ads,Real Estate,Latin America,2023-06-17,Converted,34624.14
+L1257,Website Inquiry,Logistics,India,2025-05-08,Open,11686.62
+L1258,Referral,Finance,Asia Pacific,2025-12-06,Open,19212.29
+L1259,Cold Email,Finance,Latin America,2024-10-09,Lost,18267.86
+L1260,Website Inquiry,Education,Middle East,2024-06-18,Open,28113.44
+L1261,Webinar,Media,Europe,2024-02-23,Converted,22788.65
+L1262,Referral,Technology,Asia Pacific,2024-10-05,Lost,43073.03
+L1263,Website Inquiry,Retail,Middle East,2024-05-03,Open,16622.71
+L1264,Referral,Retail,North America,2024-06-27,Converted,22648.09
+L1265,LinkedIn Outreach,Logistics,Middle East,2025-03-21,Converted,18630.72
+L1266,Partner Network,Technology,Asia Pacific,2023-09-26,Open,21809.71
+L1267,Website Inquiry,Media,Asia Pacific,2024-09-06,Open,20806.49
+L1268,Website Inquiry,Technology,North America,2025-07-25,Lost,13298.99
+L1269,Website Inquiry,Education,Middle East,2024-10-09,Lost,32111.95
+L1270,Website Inquiry,Real Estate,Middle East,2023-05-29,Converted,15190.4
+L1271,Partner Network,Logistics,North America,2023-01-20,Converted,14607.62
+L1272,Webinar,Finance,Middle East,2025-07-27,Converted,8595.74
+L1273,Paid Ads,Logistics,Latin America,2023-07-24,Converted,16367.35
+L1274,Partner Network,Retail,North America,2023-05-31,Open,15082.58
+L1275,LinkedIn Outreach,Media,Europe,2024-03-12,Open,2631.19
+L1276,Industry Conference,Technology,Asia Pacific,2025-11-02,Converted,6009.08
+L1277,Website Inquiry,Media,Europe,2024-06-27,Open,19507.91
+L1278,LinkedIn Outreach,Education,Latin America,2023-09-29,Open,42128.47
+L1279,Webinar,Logistics,Latin America,2024-12-15,Converted,9564.6
+L1280,Referral,Manufacturing,India,2023-05-21,Converted,21605.43
+L1281,Webinar,Logistics,India,2024-05-15,Lost,19265.46
+L1282,Website Inquiry,Finance,India,2025-01-26,Lost,30013.08
+L1283,Industry Conference,Logistics,North America,2024-08-06,Lost,31111.96
+L1284,Industry Conference,Energy,Middle East,2023-11-20,Open,57207.0
+L1285,Webinar,Education,Latin America,2025-06-16,Lost,24950.13
+L1286,Industry Conference,Healthcare,Europe,2024-09-11,Open,14009.88
+L1287,Industry Conference,Education,Europe,2025-12-19,Open,16120.78
+L1288,Referral,Technology,Europe,2023-01-17,Lost,17017.12
+L1289,Cold Email,Healthcare,Europe,2024-09-05,Open,15420.62
+L1290,Referral,Technology,India,2023-08-01,Lost,47216.24
+L1291,Partner Network,Technology,Europe,2023-10-03,Lost,30377.64
+L1292,Cold Email,Finance,Middle East,2024-06-25,Converted,8076.07
+L1293,Industry Conference,Finance,India,2023-08-25,Lost,27991.93
+L1294,Referral,Real Estate,Europe,2023-08-08,Lost,11967.93
+L1295,Referral,Retail,North America,2023-11-15,Open,30957.75
+L1296,Industry Conference,Real Estate,Asia Pacific,2024-07-11,Converted,37307.72
+L1297,Referral,Real Estate,Asia Pacific,2024-07-31,Lost,19448.12
+L1298,Referral,Retail,Asia Pacific,2024-03-07,Open,16019.74
+L1299,Referral,Manufacturing,India,2024-12-03,Lost,43598.21
+L1300,Paid Ads,Healthcare,Europe,2024-02-21,Lost,14902.28
+L1301,Partner Network,Media,Latin America,2024-06-24,Open,14062.19
+L1302,Website Inquiry,Real Estate,Latin America,2025-11-01,Open,12790.32
+L1303,LinkedIn Outreach,Logistics,Latin America,2025-09-27,Open,21063.29
+L1304,LinkedIn Outreach,Logistics,India,2024-05-29,Converted,24912.77
+L1305,Partner Network,Technology,Middle East,2023-04-15,Converted,34839.55
+L1306,Industry Conference,Retail,North America,2023-07-09,Open,28625.81
+L1307,Referral,Technology,North America,2025-05-17,Lost,28397.19
+L1308,Referral,Energy,Asia Pacific,2024-07-20,Converted,40098.75
+L1309,Referral,Energy,Asia Pacific,2023-04-01,Lost,12450.82
+L1310,Industry Conference,Media,Latin America,2023-01-08,Open,9222.79
+L1311,Partner Network,Finance,Latin America,2024-11-14,Lost,29322.43
+L1312,LinkedIn Outreach,Finance,Asia Pacific,2023-09-25,Lost,20554.67
+L1313,Referral,Retail,Europe,2024-06-20,Converted,34901.45
+L1314,Referral,Retail,Middle East,2023-11-27,Converted,21557.87
+L1315,Paid Ads,Real Estate,Middle East,2025-06-23,Open,15724.63
+L1316,LinkedIn Outreach,Energy,Middle East,2025-05-25,Lost,29533.98
+L1317,Partner Network,Real Estate,Middle East,2023-01-20,Lost,22947.09
+L1318,Industry Conference,Finance,Asia Pacific,2023-08-18,Lost,21567.51
+L1319,Website Inquiry,Healthcare,North America,2023-06-04,Lost,62430.04
+L1320,LinkedIn Outreach,Healthcare,Asia Pacific,2023-11-02,Open,38603.75
+L1321,Referral,Retail,Middle East,2023-03-15,Open,31393.43
+L1322,Industry Conference,Technology,Asia Pacific,2025-01-26,Open,23309.63
+L1323,Partner Network,Finance,Middle East,2023-10-31,Lost,22302.45
+L1324,Industry Conference,Healthcare,India,2025-05-30,Converted,18693.37
+L1325,Cold Email,Finance,Latin America,2023-09-19,Converted,24509.41
+L1326,Referral,Education,North America,2023-03-27,Open,16851.53
+L1327,Paid Ads,Logistics,India,2024-09-23,Open,10972.06
+L1328,Partner Network,Energy,Europe,2025-01-16,Lost,21431.88
+L1329,LinkedIn Outreach,Real Estate,Asia Pacific,2023-03-23,Lost,25514.89
+L1330,Paid Ads,Finance,Europe,2025-01-02,Lost,34941.64
+L1331,Industry Conference,Logistics,Asia Pacific,2024-03-06,Converted,14107.04
+L1332,Cold Email,Education,Latin America,2024-05-26,Lost,22393.04
+L1333,Partner Network,Real Estate,India,2023-07-30,Lost,28516.04
+L1334,Partner Network,Finance,Latin America,2024-12-25,Lost,28202.16
+L1335,Industry Conference,Retail,Middle East,2025-04-12,Lost,46059.49
+L1336,Referral,Logistics,Latin America,2023-11-13,Converted,18884.38
+L1337,LinkedIn Outreach,Real Estate,Latin America,2024-04-29,Open,13456.23
+L1338,Paid Ads,Finance,Middle East,2023-11-29,Open,23143.03
+L1339,LinkedIn Outreach,Logistics,Asia Pacific,2023-12-29,Lost,19399.31
+L1340,Website Inquiry,Education,Middle East,2025-04-24,Open,17648.54
+L1341,Website Inquiry,Finance,India,2023-02-20,Open,16410.3
+L1342,Website Inquiry,Finance,Latin America,2024-01-03,Lost,25565.96
+L1343,Industry Conference,Finance,Middle East,2024-11-11,Open,15206.26
+L1344,Paid Ads,Media,Latin America,2025-04-23,Lost,31379.99
+L1345,LinkedIn Outreach,Retail,India,2024-05-23,Open,30658.28
+L1346,Referral,Education,Europe,2024-06-30,Open,26715.95
+L1347,Referral,Real Estate,India,2023-11-23,Lost,12438.54
+L1348,Webinar,Media,North America,2023-08-10,Lost,24993.44
+L1349,Industry Conference,Technology,North America,2025-02-22,Open,36073.04
+L1350,LinkedIn Outreach,Media,North America,2023-03-21,Open,32481.56
+L1351,Partner Network,Energy,Latin America,2025-08-21,Converted,30282.03
+L1352,Webinar,Energy,Asia Pacific,2024-03-31,Open,22223.43
+L1353,Webinar,Finance,Asia Pacific,2024-02-13,Lost,21722.76
+L1354,Webinar,Media,Asia Pacific,2025-07-31,Lost,38908.66
+L1355,LinkedIn Outreach,Technology,Latin America,2024-12-17,Open,25364.73
+L1356,Partner Network,Media,India,2024-09-17,Lost,25522.71
+L1357,Website Inquiry,Retail,Asia Pacific,2024-04-11,Open,71264.77
+L1358,Webinar,Retail,Europe,2024-04-01,Converted,18672.28
+L1359,Partner Network,Technology,North America,2023-02-18,Open,5663.05
+L1360,Partner Network,Media,India,2024-01-31,Lost,20101.28
+L1361,Industry Conference,Logistics,North America,2025-03-27,Open,20708.99
+L1362,Referral,Retail,Asia Pacific,2024-11-03,Open,25178.03
+L1363,Cold Email,Retail,India,2024-07-24,Open,28071.93
+L1364,Paid Ads,Healthcare,Middle East,2023-05-23,Converted,6343.85
+L1365,Paid Ads,Media,Europe,2024-07-25,Lost,28354.48
+L1366,Referral,Retail,Asia Pacific,2024-12-20,Converted,21347.14
+L1367,Referral,Education,Asia Pacific,2025-11-09,Converted,19117.24
+L1368,Referral,Media,Europe,2025-03-29,Lost,8286.63
+L1369,Partner Network,Energy,Europe,2024-11-09,Lost,42810.34
+L1370,Partner Network,Healthcare,Middle East,2023-02-26,Lost,17524.35
+L1371,LinkedIn Outreach,Retail,Asia Pacific,2023-08-25,Lost,30479.55
+L1372,Cold Email,Healthcare,Latin America,2024-06-18,Lost,13995.7
+L1373,Webinar,Energy,Asia Pacific,2024-01-01,Open,25723.42
+L1374,Partner Network,Technology,North America,2024-06-27,Lost,19274.54
+L1375,Cold Email,Technology,India,2023-03-20,Lost,30027.12
+L1376,Cold Email,Media,India,2023-08-11,Converted,18942.42
+L1377,Cold Email,Energy,North America,2025-06-08,Lost,13644.09
+L1378,LinkedIn Outreach,Manufacturing,India,2024-12-08,Converted,21838.41
+L1379,Cold Email,Manufacturing,Europe,2024-10-04,Lost,21288.05
+L1380,Industry Conference,Media,India,2025-06-12,Lost,24889.66
+L1381,Webinar,Finance,India,2025-11-13,Open,34407.45
+L1382,Industry Conference,Healthcare,North America,2023-08-25,Open,12002.29
+L1383,Partner Network,Healthcare,Middle East,2025-02-27,Converted,33567.06
+L1384,Referral,Technology,India,2024-01-25,Converted,10991.06
+L1385,Website Inquiry,Manufacturing,Latin America,2024-06-05,Converted,29468.67
+L1386,Referral,Real Estate,India,2023-04-01,Lost,29916.03
+L1387,LinkedIn Outreach,Retail,Middle East,2025-06-12,Lost,17044.43
+L1388,Partner Network,Retail,North America,2023-01-04,Converted,14383.2
+L1389,Paid Ads,Retail,Middle East,2025-11-30,Converted,13975.07
+L1390,Referral,Technology,North America,2024-02-08,Converted,22881.18
+L1391,Website Inquiry,Energy,Europe,2025-01-15,Lost,30854.29
+L1392,Partner Network,Logistics,North America,2025-06-02,Lost,20412.38
+L1393,LinkedIn Outreach,Manufacturing,Europe,2023-05-24,Converted,5264.1
+L1394,Cold Email,Manufacturing,Europe,2024-11-07,Lost,16460.33
+L1395,Partner Network,Real Estate,North America,2024-10-04,Converted,16155.68
+L1396,Industry Conference,Healthcare,Latin America,2023-09-13,Converted,27979.8
+L1397,Referral,Finance,Asia Pacific,2024-09-07,Open,28682.38
+L1398,Website Inquiry,Media,North America,2025-11-04,Converted,23755.18
+L1399,Partner Network,Healthcare,India,2024-09-25,Converted,33597.13
+L1400,Cold Email,Energy,Latin America,2025-04-16,Lost,34800.65
+L1401,Referral,Media,Latin America,2024-10-30,Converted,16973.79
+L1402,Partner Network,Manufacturing,India,2025-04-04,Open,13808.19
+L1403,Referral,Energy,Asia Pacific,2024-08-28,Converted,21139.77
+L1404,Partner Network,Media,Latin America,2023-09-18,Lost,23731.71
+L1405,LinkedIn Outreach,Real Estate,Europe,2024-01-28,Converted,16529.89
+L1406,Paid Ads,Real Estate,Asia Pacific,2025-05-11,Lost,79665.03
+L1407,Website Inquiry,Education,India,2025-02-15,Lost,41618.37
+L1408,LinkedIn Outreach,Logistics,Asia Pacific,2023-12-23,Converted,15727.8
+L1409,Referral,Real Estate,North America,2024-09-08,Lost,12281.69
+L1410,LinkedIn Outreach,Manufacturing,Asia Pacific,2025-04-11,Lost,15063.38
+L1411,Webinar,Finance,Europe,2023-01-01,Converted,35098.06
+L1412,Paid Ads,Retail,North America,2024-09-14,Converted,35506.8
+L1413,Website Inquiry,Education,Middle East,2024-08-10,Open,41861.33
+L1414,Website Inquiry,Retail,India,2024-03-06,Open,13588.08
+L1415,Partner Network,Logistics,India,2025-05-30,Open,27925.95
+L1416,Webinar,Media,Asia Pacific,2024-10-21,Lost,14270.93
+L1417,Cold Email,Technology,Latin America,2025-08-10,Lost,46156.98
+L1418,Website Inquiry,Real Estate,North America,2025-06-23,Open,13842.21
+L1419,Website Inquiry,Finance,Middle East,2025-06-24,Converted,10754.44
+L1420,Industry Conference,Logistics,North America,2024-03-13,Converted,11898.29
+L1421,Referral,Retail,India,2025-11-12,Converted,21887.09
+L1422,Industry Conference,Education,North America,2025-08-27,Lost,30643.47
+L1423,Website Inquiry,Real Estate,Middle East,2023-12-14,Open,29691.7
+L1424,Partner Network,Manufacturing,Latin America,2023-06-23,Lost,12181.29
+L1425,Referral,Real Estate,Asia Pacific,2024-08-04,Open,17984.1
+L1426,Cold Email,Education,Europe,2025-11-21,Open,16774.17
+L1427,Website Inquiry,Education,North America,2024-11-17,Converted,11230.36
+L1428,Industry Conference,Technology,Europe,2023-07-11,Lost,16566.75
+L1429,Referral,Real Estate,India,2024-04-26,Lost,41009.11
+L1430,Cold Email,Real Estate,Asia Pacific,2024-09-27,Lost,10383.52
+L1431,Cold Email,Technology,Asia Pacific,2024-04-05,Converted,24519.24
+L1432,Cold Email,Energy,North America,2024-02-12,Open,41460.38
+L1433,Industry Conference,Energy,Latin America,2023-10-29,Lost,40445.61
+L1434,Industry Conference,Media,Asia Pacific,2023-02-20,Lost,47185.29
+L1435,Partner Network,Energy,North America,2023-04-05,Open,25696.62
+L1436,LinkedIn Outreach,Healthcare,North America,2024-05-16,Lost,27550.88
+L1437,Webinar,Real Estate,Europe,2025-08-31,Converted,16729.12
+L1438,Website Inquiry,Finance,Asia Pacific,2023-05-30,Open,10254.22
+L1439,Referral,Real Estate,North America,2025-07-21,Lost,20394.79
+L1440,Referral,Healthcare,Europe,2025-04-28,Lost,37156.21
+L1441,LinkedIn Outreach,Healthcare,Middle East,2024-02-03,Converted,5206.56
+L1442,Partner Network,Retail,Europe,2025-02-25,Lost,17129.2
+L1443,Industry Conference,Real Estate,Europe,2025-10-09,Lost,28852.25
+L1444,Partner Network,Logistics,North America,2025-03-29,Converted,22036.18
+L1445,Cold Email,Healthcare,India,2024-05-14,Converted,39373.22
+L1446,Website Inquiry,Finance,India,2023-10-30,Converted,35331.63
+L1447,Referral,Technology,Latin America,2023-01-12,Converted,9516.31
+L1448,LinkedIn Outreach,Media,India,2023-08-07,Lost,22965.46
+L1449,Website Inquiry,Retail,Europe,2025-05-20,Lost,14649.6
+L1450,Referral,Technology,Latin America,2024-03-24,Converted,14548.22
+L1451,LinkedIn Outreach,Retail,North America,2023-12-27,Open,9952.99
+L1452,Cold Email,Finance,Asia Pacific,2025-11-26,Open,24876.76
+L1453,Partner Network,Education,Europe,2025-08-09,Converted,39766.46
+L1454,Paid Ads,Real Estate,Europe,2023-04-13,Lost,25973.0
+L1455,Paid Ads,Manufacturing,Latin America,2024-05-25,Open,9587.28
+L1456,Industry Conference,Logistics,North America,2023-09-06,Lost,21413.34
+L1457,Website Inquiry,Technology,Middle East,2025-07-23,Open,28301.05
+L1458,Industry Conference,Real Estate,Europe,2023-10-01,Lost,20613.09
+L1459,Partner Network,Logistics,Middle East,2025-08-09,Lost,25745.13
+L1460,Referral,Education,Middle East,2025-12-23,Lost,15293.86
+L1461,Website Inquiry,Manufacturing,India,2024-10-11,Open,19401.48
+L1462,Webinar,Logistics,North America,2025-06-25,Converted,18787.41
+L1463,Website Inquiry,Logistics,Middle East,2025-10-30,Open,43267.71
+L1464,Cold Email,Technology,North America,2025-05-23,Converted,12328.73
+L1465,Cold Email,Energy,India,2025-07-02,Lost,5683.55
+L1466,Referral,Manufacturing,North America,2023-11-22,Lost,41941.75
+L1467,Website Inquiry,Real Estate,Europe,2025-08-30,Converted,23357.73
+L1468,LinkedIn Outreach,Education,Middle East,2025-07-10,Lost,10907.14
+L1469,Referral,Manufacturing,North America,2024-06-14,Converted,33846.6
+L1470,Referral,Finance,Asia Pacific,2024-05-21,Lost,29148.55
+L1471,Webinar,Energy,North America,2024-07-21,Converted,46653.53
+L1472,LinkedIn Outreach,Finance,Middle East,2025-12-03,Lost,24287.79
+L1473,Cold Email,Education,India,2025-09-19,Converted,62516.15
+L1474,LinkedIn Outreach,Technology,India,2024-05-04,Open,20707.21
+L1475,Paid Ads,Technology,Middle East,2024-07-16,Converted,29175.3
+L1476,LinkedIn Outreach,Education,Europe,2025-06-19,Lost,31227.48
+L1477,Website Inquiry,Retail,Europe,2023-06-08,Open,80645.71
+L1478,Webinar,Education,India,2024-08-08,Converted,17481.69
+L1479,Webinar,Energy,India,2024-04-25,Open,17191.02
+L1480,Referral,Healthcare,Middle East,2024-07-10,Open,31539.32
+L1481,Partner Network,Technology,Europe,2024-11-18,Open,10367.42
+L1482,Website Inquiry,Media,India,2024-10-16,Open,14596.56
+L1483,Website Inquiry,Energy,Europe,2023-06-15,Open,20413.68
+L1484,Referral,Energy,India,2023-10-11,Open,45946.44
+L1485,Referral,Energy,North America,2023-11-05,Converted,31549.82
+L1486,Partner Network,Logistics,Asia Pacific,2024-04-18,Lost,22891.96
+L1487,Website Inquiry,Energy,Latin America,2025-02-23,Lost,16628.53
+L1488,Website Inquiry,Technology,North America,2023-11-09,Converted,54792.22
+L1489,Partner Network,Healthcare,Latin America,2024-03-14,Converted,21341.37
+L1490,Partner Network,Healthcare,India,2023-05-12,Open,14588.84
+L1491,Referral,Energy,Asia Pacific,2025-04-29,Open,59902.2
+L1492,Industry Conference,Finance,Asia Pacific,2025-04-14,Lost,10646.23
+L1493,Referral,Technology,India,2024-11-08,Lost,40365.16
+L1494,Partner Network,Technology,India,2025-08-12,Open,22167.12
+L1495,Industry Conference,Manufacturing,Europe,2025-05-01,Lost,31512.61
+L1496,Paid Ads,Real Estate,India,2023-05-08,Open,28784.09
+L1497,Referral,Retail,Middle East,2024-02-28,Lost,31290.26
+L1498,Referral,Retail,India,2025-05-10,Converted,62568.08
+L1499,LinkedIn Outreach,Finance,Middle East,2025-03-08,Converted,57864.88
+L1500,LinkedIn Outreach,Retail,India,2023-02-10,Open,15015.82
+L1501,LinkedIn Outreach,Manufacturing,Europe,2025-02-18,Open,28246.8
+L1502,Webinar,Education,Middle East,2025-09-03,Lost,7722.43
+L1503,LinkedIn Outreach,Retail,North America,2023-01-13,Converted,32950.93
+L1504,LinkedIn Outreach,Technology,Middle East,2024-12-21,Open,36742.8
+L1505,Partner Network,Education,Europe,2024-09-03,Lost,5736.9
+L1506,Website Inquiry,Retail,Latin America,2025-03-09,Converted,21747.81
+L1507,Partner Network,Technology,Middle East,2025-05-08,Converted,31484.34
+L1508,Referral,Technology,India,2024-03-27,Converted,26286.24
+L1509,Website Inquiry,Energy,India,2025-09-26,Converted,10773.72
+L1510,Referral,Healthcare,Latin America,2024-03-25,Open,11466.55
+L1511,Referral,Finance,Europe,2024-07-12,Lost,20446.68
+L1512,Webinar,Manufacturing,Asia Pacific,2025-06-11,Converted,17480.4
+L1513,Referral,Logistics,India,2025-09-21,Converted,18368.74
+L1514,Cold Email,Real Estate,North America,2023-03-01,Lost,9909.35
+L1515,Website Inquiry,Retail,Europe,2025-03-07,Lost,22362.69
+L1516,LinkedIn Outreach,Retail,Middle East,2024-11-19,Lost,46120.42
+L1517,Webinar,Education,Middle East,2025-04-08,Converted,11044.77
+L1518,Referral,Education,North America,2023-12-05,Converted,19571.47
+L1519,Industry Conference,Real Estate,India,2025-08-15,Lost,29772.25
+L1520,Paid Ads,Retail,Europe,2023-09-19,Open,8531.82
+L1521,Cold Email,Media,North America,2025-12-29,Lost,22477.77
+L1522,Paid Ads,Manufacturing,India,2023-02-25,Converted,36196.92
+L1523,Referral,Retail,Europe,2025-03-17,Converted,12445.13
+L1524,Website Inquiry,Healthcare,Middle East,2023-02-25,Converted,23598.9
+L1525,LinkedIn Outreach,Real Estate,Europe,2023-06-21,Open,34917.48
+L1526,Partner Network,Media,Latin America,2025-05-27,Lost,60974.61
+L1527,Paid Ads,Manufacturing,Asia Pacific,2023-10-05,Lost,22985.4
+L1528,LinkedIn Outreach,Retail,Europe,2025-08-03,Lost,14777.77
+L1529,Industry Conference,Logistics,Asia Pacific,2024-01-08,Converted,7010.89
+L1530,Referral,Energy,Europe,2023-04-13,Converted,14846.71
+L1531,Cold Email,Healthcare,Asia Pacific,2024-06-16,Converted,9569.72
+L1532,Website Inquiry,Logistics,Latin America,2025-02-15,Converted,47960.87
+L1533,Paid Ads,Education,Middle East,2024-11-01,Open,33878.37
+L1534,Industry Conference,Education,India,2024-03-09,Converted,11464.9
+L1535,LinkedIn Outreach,Retail,Asia Pacific,2025-07-20,Converted,14313.23
+L1536,Referral,Education,Latin America,2024-10-31,Converted,22791.4
+L1537,Referral,Healthcare,Asia Pacific,2024-11-22,Lost,36062.75
+L1538,LinkedIn Outreach,Manufacturing,Middle East,2025-02-15,Open,28281.95
+L1539,LinkedIn Outreach,Technology,Asia Pacific,2024-07-23,Lost,26926.18
+L1540,Webinar,Finance,Latin America,2025-05-13,Converted,24399.09
+L1541,Cold Email,Real Estate,Latin America,2024-05-31,Open,11826.23
+L1542,Cold Email,Manufacturing,North America,2023-06-17,Lost,22944.78
+L1543,Referral,Technology,Middle East,2025-08-21,Open,21544.82
+L1544,Webinar,Media,North America,2023-02-09,Open,9488.95
+L1545,Partner Network,Healthcare,Middle East,2023-04-17,Lost,47369.56
+L1546,Referral,Logistics,Asia Pacific,2024-12-17,Lost,15898.85
+L1547,Industry Conference,Technology,Latin America,2024-04-04,Open,9644.84
+L1548,Cold Email,Healthcare,North America,2023-05-21,Open,17359.79
+L1549,Referral,Energy,Asia Pacific,2023-03-24,Converted,19170.92
+L1550,Website Inquiry,Logistics,Latin America,2023-03-05,Open,21209.63
+L1551,Website Inquiry,Education,Middle East,2024-05-21,Converted,19002.57
+L1552,Referral,Education,Latin America,2024-02-13,Open,21836.45
+L1553,Paid Ads,Logistics,Asia Pacific,2023-02-11,Open,23763.9
+L1554,Webinar,Media,North America,2023-11-09,Converted,23143.2
+L1555,Industry Conference,Media,North America,2024-05-03,Lost,26826.37
+L1556,Website Inquiry,Media,Latin America,2023-09-16,Lost,27633.61
+L1557,Website Inquiry,Technology,Asia Pacific,2025-08-27,Lost,27981.77
+L1558,Industry Conference,Real Estate,Europe,2023-08-23,Converted,31482.56
+L1559,Cold Email,Technology,Middle East,2024-03-22,Open,14965.68
+L1560,Referral,Retail,Middle East,2025-08-10,Open,15263.66
+L1561,Cold Email,Finance,Asia Pacific,2024-06-08,Lost,36144.46
+L1562,Partner Network,Logistics,Europe,2025-01-25,Lost,17642.84
+L1563,Website Inquiry,Manufacturing,North America,2023-12-10,Lost,20602.74
+L1564,Referral,Finance,India,2023-08-23,Lost,19659.65
+L1565,Partner Network,Energy,India,2023-12-02,Open,59873.95
+L1566,LinkedIn Outreach,Technology,Asia Pacific,2024-09-29,Lost,13589.43
+L1567,LinkedIn Outreach,Technology,Europe,2023-08-10,Open,13447.74
+L1568,Referral,Healthcare,Europe,2023-02-22,Converted,21875.38
+L1569,LinkedIn Outreach,Finance,Middle East,2024-09-30,Lost,19951.42
+L1570,Partner Network,Healthcare,North America,2025-02-07,Open,11402.31
+L1571,Cold Email,Manufacturing,Latin America,2025-03-23,Converted,20960.32
+L1572,LinkedIn Outreach,Healthcare,Europe,2024-02-11,Lost,22184.63
+L1573,Webinar,Finance,Latin America,2023-06-05,Open,16706.77
+L1574,Webinar,Logistics,India,2024-05-12,Converted,20314.55
+L1575,Webinar,Energy,Latin America,2023-07-28,Converted,14319.64
+L1576,LinkedIn Outreach,Technology,North America,2024-09-09,Lost,11418.01
+L1577,Website Inquiry,Manufacturing,North America,2023-09-05,Converted,17571.86
+L1578,Paid Ads,Technology,Latin America,2023-03-26,Open,12432.68
+L1579,Partner Network,Retail,Asia Pacific,2024-12-12,Lost,10178.25
+L1580,Referral,Energy,Europe,2025-12-27,Open,6839.39
+L1581,Referral,Real Estate,Asia Pacific,2025-05-27,Converted,24609.04
+L1582,Website Inquiry,Healthcare,Latin America,2025-01-28,Open,17260.25
+L1583,Webinar,Education,Europe,2023-05-22,Lost,36249.34
+L1584,Cold Email,Finance,Middle East,2025-11-02,Open,6315.42
+L1585,Website Inquiry,Technology,Asia Pacific,2024-11-29,Lost,18027.61
+L1586,Referral,Healthcare,Asia Pacific,2023-01-26,Lost,24549.04
+L1587,Industry Conference,Manufacturing,Latin America,2025-05-10,Lost,15477.42
+L1588,Webinar,Technology,India,2025-09-30,Lost,21528.99
+L1589,Website Inquiry,Real Estate,Latin America,2023-08-05,Lost,6873.43
+L1590,Partner Network,Energy,Asia Pacific,2025-06-06,Lost,17433.48
+L1591,Paid Ads,Energy,Europe,2025-01-11,Open,13637.74
+L1592,LinkedIn Outreach,Technology,India,2025-07-30,Lost,34440.95
+L1593,Cold Email,Manufacturing,Latin America,2023-11-10,Lost,23762.18
+L1594,LinkedIn Outreach,Energy,Latin America,2025-06-10,Converted,32096.49
+L1595,Partner Network,Energy,Asia Pacific,2023-12-27,Open,38197.07
+L1596,Cold Email,Real Estate,Asia Pacific,2025-12-04,Open,16683.86
+L1597,Industry Conference,Finance,Middle East,2024-07-07,Lost,23254.4
+L1598,Partner Network,Manufacturing,Latin America,2025-09-17,Lost,11789.62
+L1599,Website Inquiry,Manufacturing,Asia Pacific,2025-08-10,Lost,26405.8
+L1600,Webinar,Logistics,North America,2025-06-11,Lost,28317.32
+L1601,Cold Email,Logistics,India,2024-07-03,Lost,25515.11
+L1602,Referral,Energy,North America,2024-10-22,Lost,16673.9
+L1603,Industry Conference,Education,India,2024-05-17,Lost,49536.13
+L1604,Partner Network,Logistics,Latin America,2023-06-27,Lost,22154.9
+L1605,LinkedIn Outreach,Energy,Middle East,2024-07-25,Open,75900.4
+L1606,Webinar,Media,Asia Pacific,2025-07-12,Lost,11828.97
+L1607,Webinar,Retail,Asia Pacific,2024-05-14,Lost,29641.53
+L1608,LinkedIn Outreach,Retail,Asia Pacific,2025-08-09,Open,34943.08
+L1609,Paid Ads,Manufacturing,Latin America,2025-02-15,Open,11960.86
+L1610,Referral,Education,India,2024-11-19,Lost,19178.0
+L1611,LinkedIn Outreach,Real Estate,Asia Pacific,2023-02-28,Converted,9531.21
+L1612,Referral,Finance,North America,2025-10-09,Open,38910.76
+L1613,Webinar,Logistics,Asia Pacific,2024-10-27,Lost,20848.85
+L1614,Industry Conference,Media,Latin America,2024-01-08,Converted,13671.19
+L1615,Referral,Energy,Middle East,2025-09-25,Converted,35164.47
+L1616,Website Inquiry,Education,North America,2024-03-10,Lost,21847.5
+L1617,Industry Conference,Manufacturing,Asia Pacific,2024-12-27,Lost,32820.47
+L1618,Referral,Logistics,Asia Pacific,2024-06-13,Converted,27238.32
+L1619,Webinar,Education,Europe,2024-11-28,Converted,12664.93
+L1620,Partner Network,Logistics,India,2024-07-26,Lost,16374.25
+L1621,Cold Email,Finance,North America,2024-07-19,Lost,13879.31
+L1622,Paid Ads,Finance,Europe,2023-01-21,Lost,11375.26
+L1623,Website Inquiry,Real Estate,Middle East,2025-11-24,Open,8101.6
+L1624,Paid Ads,Retail,India,2024-01-27,Open,54379.77
+L1625,Industry Conference,Healthcare,North America,2023-06-25,Lost,25280.66
+L1626,Industry Conference,Healthcare,Asia Pacific,2024-05-09,Open,27153.31
+L1627,Referral,Logistics,North America,2025-04-12,Converted,37083.91
+L1628,Webinar,Real Estate,Asia Pacific,2025-09-27,Lost,16286.36
+L1629,Website Inquiry,Healthcare,India,2024-05-07,Lost,9944.51
+L1630,Referral,Manufacturing,Asia Pacific,2025-09-02,Open,31412.51
+L1631,Referral,Healthcare,Middle East,2025-10-02,Converted,10894.49
+L1632,Cold Email,Technology,Latin America,2025-07-06,Open,31046.58
+L1633,Cold Email,Energy,Asia Pacific,2023-02-05,Open,9061.03
+L1634,Industry Conference,Real Estate,Middle East,2023-07-10,Lost,10447.37
+L1635,Webinar,Manufacturing,Latin America,2024-08-25,Open,15425.93
+L1636,Referral,Education,India,2024-03-29,Open,30473.88
+L1637,Partner Network,Manufacturing,India,2025-04-08,Lost,46331.69
+L1638,Referral,Retail,North America,2024-05-13,Lost,27131.65
+L1639,Webinar,Education,Middle East,2024-09-19,Lost,15753.99
+L1640,Partner Network,Media,Middle East,2025-01-25,Lost,34205.21
+L1641,Cold Email,Energy,Europe,2025-08-27,Lost,8898.75
+L1642,Industry Conference,Energy,Europe,2025-12-23,Lost,13046.93
+L1643,LinkedIn Outreach,Energy,Latin America,2024-12-05,Lost,22926.95
+L1644,Website Inquiry,Energy,Latin America,2025-05-21,Lost,31920.57
+L1645,Webinar,Logistics,Europe,2024-11-08,Converted,19688.61
+L1646,Website Inquiry,Energy,Latin America,2024-12-21,Open,18599.69
+L1647,Website Inquiry,Energy,Asia Pacific,2025-07-18,Open,19174.28
+L1648,Website Inquiry,Energy,Europe,2024-07-08,Converted,36921.51
+L1649,Webinar,Real Estate,Middle East,2024-09-19,Open,14381.43
+L1650,LinkedIn Outreach,Logistics,Asia Pacific,2024-05-29,Lost,12562.18
+L1651,Referral,Finance,Latin America,2024-04-17,Open,19016.32
+L1652,Industry Conference,Manufacturing,India,2023-09-05,Open,39436.49
+L1653,Webinar,Manufacturing,North America,2024-01-30,Converted,15284.83
+L1654,Referral,Education,Europe,2024-10-08,Open,19142.75
+L1655,LinkedIn Outreach,Real Estate,India,2023-09-02,Lost,8811.8
+L1656,Referral,Technology,Latin America,2024-01-15,Lost,19562.24
+L1657,LinkedIn Outreach,Manufacturing,Middle East,2024-01-28,Lost,24666.3
+L1658,Website Inquiry,Healthcare,North America,2024-03-19,Open,10904.08
+L1659,Partner Network,Technology,India,2025-09-18,Open,36955.36
+L1660,Industry Conference,Energy,North America,2024-07-20,Lost,24505.73
+L1661,Industry Conference,Energy,Europe,2025-12-10,Converted,16571.46
+L1662,Website Inquiry,Logistics,Latin America,2024-08-02,Open,24598.43
+L1663,Webinar,Technology,Middle East,2023-07-25,Lost,27928.95
+L1664,Website Inquiry,Healthcare,Latin America,2024-02-02,Lost,7414.32
+L1665,Paid Ads,Logistics,North America,2024-08-29,Lost,25076.37
+L1666,Industry Conference,Education,India,2024-04-10,Lost,38755.28
+L1667,Referral,Technology,Europe,2025-01-09,Lost,14271.2
+L1668,Industry Conference,Real Estate,Europe,2024-01-03,Lost,16760.46
+L1669,LinkedIn Outreach,Energy,Latin America,2024-09-11,Lost,18247.35
+L1670,Industry Conference,Energy,India,2023-01-29,Lost,32097.26
+L1671,Referral,Retail,India,2025-12-29,Converted,11977.67
+L1672,Referral,Logistics,North America,2023-09-17,Lost,27290.35
+L1673,Webinar,Finance,Latin America,2024-07-15,Open,18427.43
+L1674,LinkedIn Outreach,Finance,Latin America,2023-04-04,Lost,47398.22
+L1675,Webinar,Logistics,Asia Pacific,2023-04-22,Converted,18991.39
+L1676,LinkedIn Outreach,Real Estate,Latin America,2024-08-21,Lost,5162.77
+L1677,Industry Conference,Media,Europe,2023-09-16,Lost,29831.95
+L1678,Industry Conference,Logistics,North America,2025-10-02,Converted,26601.74
+L1679,Cold Email,Real Estate,India,2023-07-30,Converted,23981.94
+L1680,LinkedIn Outreach,Education,Latin America,2023-01-26,Converted,38237.25
+L1681,LinkedIn Outreach,Energy,North America,2024-08-05,Lost,8072.06
+L1682,Referral,Healthcare,Latin America,2025-08-19,Lost,13154.8
+L1683,LinkedIn Outreach,Media,India,2025-09-07,Open,21472.77
+L1684,Industry Conference,Technology,Middle East,2025-06-21,Converted,23337.14
+L1685,Paid Ads,Media,India,2024-11-28,Open,19885.88
+L1686,Webinar,Healthcare,India,2024-01-13,Open,8890.66
+L1687,Partner Network,Retail,India,2023-04-16,Lost,16847.58
+L1688,Partner Network,Energy,Latin America,2024-06-01,Converted,45770.56
+L1689,Industry Conference,Finance,Asia Pacific,2025-09-05,Lost,11655.91
+L1690,LinkedIn Outreach,Real Estate,India,2023-08-22,Lost,21229.39
+L1691,Webinar,Logistics,Europe,2023-05-14,Open,27341.01
+L1692,Industry Conference,Logistics,Europe,2025-03-31,Open,31639.43
+L1693,Cold Email,Finance,North America,2025-10-04,Lost,29761.14
+L1694,Referral,Media,Asia Pacific,2023-06-01,Lost,16199.78
+L1695,Website Inquiry,Energy,North America,2023-04-20,Open,13123.66
+L1696,Website Inquiry,Manufacturing,Europe,2023-11-07,Lost,47583.7
+L1697,Webinar,Real Estate,Europe,2023-11-02,Open,33165.54
+L1698,Cold Email,Education,Middle East,2024-09-14,Lost,22267.58
+L1699,Website Inquiry,Healthcare,India,2023-06-24,Open,41458.65
+L1700,Paid Ads,Media,Europe,2024-05-23,Open,8796.28
+L1701,Referral,Technology,Latin America,2023-08-31,Lost,9979.45
+L1702,Website Inquiry,Retail,Latin America,2025-05-02,Lost,5265.18
+L1703,Referral,Logistics,North America,2024-04-07,Lost,23203.04
+L1704,Partner Network,Media,North America,2025-12-06,Lost,23760.8
+L1705,Webinar,Retail,India,2025-02-18,Converted,9444.3
+L1706,LinkedIn Outreach,Healthcare,India,2025-07-11,Lost,32577.78
+L1707,Webinar,Logistics,Middle East,2025-06-25,Converted,6631.98
+L1708,LinkedIn Outreach,Logistics,Asia Pacific,2024-08-31,Lost,25776.32
+L1709,Webinar,Manufacturing,North America,2025-05-28,Open,28728.18
+L1710,Partner Network,Media,India,2024-09-17,Converted,23063.27
+L1711,Partner Network,Energy,North America,2023-05-04,Open,8678.3
+L1712,Referral,Finance,India,2023-07-23,Open,38038.42
+L1713,Paid Ads,Finance,Europe,2024-03-01,Lost,16488.14
+L1714,Partner Network,Education,North America,2024-03-08,Lost,16516.18
+L1715,LinkedIn Outreach,Technology,Europe,2024-06-25,Converted,14814.41
+L1716,Webinar,Retail,North America,2023-06-16,Converted,30267.93
+L1717,LinkedIn Outreach,Media,Asia Pacific,2023-11-18,Converted,16076.58
+L1718,Webinar,Real Estate,Middle East,2024-05-06,Lost,11043.43
+L1719,Referral,Technology,Latin America,2023-12-22,Converted,34445.64
+L1720,Industry Conference,Manufacturing,Latin America,2023-06-03,Converted,20970.12
+L1721,Cold Email,Logistics,Latin America,2023-11-17,Lost,35036.61
+L1722,Referral,Energy,Europe,2023-01-06,Lost,21769.89
+L1723,LinkedIn Outreach,Media,India,2025-04-16,Converted,14275.85
+L1724,Referral,Technology,Latin America,2025-07-11,Open,7264.7
+L1725,Website Inquiry,Technology,Asia Pacific,2025-08-20,Converted,23253.06
+L1726,LinkedIn Outreach,Energy,Latin America,2024-08-19,Lost,18268.05
+L1727,Cold Email,Education,North America,2023-03-08,Converted,30888.03
+L1728,LinkedIn Outreach,Retail,Europe,2024-04-19,Lost,15682.13
+L1729,LinkedIn Outreach,Retail,North America,2024-08-13,Lost,26165.6
+L1730,Partner Network,Technology,North America,2024-08-02,Lost,21317.41
+L1731,Referral,Healthcare,North America,2025-07-18,Converted,13602.86
+L1732,Webinar,Technology,Middle East,2023-05-26,Open,16351.3
+L1733,Webinar,Technology,Middle East,2024-04-23,Open,9850.68
+L1734,Industry Conference,Energy,India,2024-06-25,Lost,49209.1
+L1735,Cold Email,Logistics,Europe,2024-02-10,Converted,25884.68
+L1736,Webinar,Energy,Asia Pacific,2025-05-20,Lost,9471.22
+L1737,Referral,Media,Asia Pacific,2023-08-24,Converted,47970.34
+L1738,Referral,Technology,Asia Pacific,2024-04-05,Open,11566.68
+L1739,LinkedIn Outreach,Retail,North America,2023-11-02,Lost,15538.89
+L1740,Partner Network,Real Estate,Middle East,2024-06-28,Open,18963.16
+L1741,Referral,Retail,Europe,2023-10-19,Lost,21582.29
+L1742,Cold Email,Finance,North America,2023-05-27,Converted,30482.39
+L1743,Paid Ads,Education,Middle East,2023-05-03,Open,6254.24
+L1744,Webinar,Manufacturing,Middle East,2023-12-06,Lost,21756.82
+L1745,Cold Email,Media,Latin America,2024-09-21,Converted,18456.2
+L1746,Referral,Media,Latin America,2024-08-14,Lost,23464.64
+L1747,Webinar,Education,Europe,2025-06-18,Open,17983.09
+L1748,Cold Email,Real Estate,Europe,2023-09-12,Converted,16739.04
+L1749,Referral,Manufacturing,Europe,2025-08-17,Open,20105.68
+L1750,Referral,Logistics,North America,2024-09-14,Lost,46671.4
+L1751,Webinar,Technology,India,2025-04-04,Converted,16910.87
+L1752,Industry Conference,Manufacturing,Europe,2024-07-11,Open,37195.92
+L1753,Webinar,Real Estate,Latin America,2025-10-21,Lost,22964.76
+L1754,Webinar,Healthcare,India,2025-10-08,Lost,22425.31
+L1755,Cold Email,Finance,North America,2025-06-15,Converted,23577.74
+L1756,Cold Email,Manufacturing,India,2023-06-14,Open,27297.35
+L1757,Website Inquiry,Manufacturing,Asia Pacific,2023-03-23,Open,17607.51
+L1758,LinkedIn Outreach,Finance,India,2025-06-03,Converted,35948.73
+L1759,Website Inquiry,Technology,Europe,2024-10-22,Converted,27330.8
+L1760,Partner Network,Manufacturing,North America,2024-05-27,Lost,10357.33
+L1761,Industry Conference,Finance,Europe,2023-02-22,Lost,5192.82
+L1762,Webinar,Finance,Latin America,2023-07-07,Lost,45968.01
+L1763,Website Inquiry,Finance,Asia Pacific,2024-04-13,Converted,23955.59
+L1764,Industry Conference,Energy,Latin America,2023-02-12,Lost,9635.44
+L1765,Industry Conference,Real Estate,Europe,2024-07-05,Open,16898.31
+L1766,Cold Email,Energy,Europe,2023-03-24,Converted,33157.74
+L1767,Industry Conference,Healthcare,Europe,2023-12-25,Converted,19492.55
+L1768,LinkedIn Outreach,Logistics,Middle East,2025-08-21,Lost,20411.19
+L1769,Cold Email,Energy,Asia Pacific,2025-11-28,Converted,30168.7
+L1770,Referral,Energy,Europe,2025-06-24,Lost,25108.97
+L1771,Website Inquiry,Real Estate,Europe,2024-07-23,Converted,28321.32
+L1772,Website Inquiry,Logistics,Latin America,2024-01-07,Lost,30012.02
+L1773,Industry Conference,Education,Latin America,2025-06-11,Lost,14494.47
+L1774,Paid Ads,Finance,Europe,2025-10-04,Converted,15241.14
+L1775,Industry Conference,Media,North America,2023-07-06,Lost,13555.09
+L1776,Partner Network,Logistics,Middle East,2025-08-20,Lost,15694.5
+L1777,Cold Email,Healthcare,Latin America,2024-12-13,Converted,20004.16
+L1778,Industry Conference,Technology,North America,2025-04-16,Converted,20760.18
+L1779,Referral,Healthcare,Middle East,2024-11-13,Open,40839.36
+L1780,LinkedIn Outreach,Finance,Europe,2024-10-19,Open,24508.12
+L1781,Website Inquiry,Logistics,Asia Pacific,2023-08-03,Open,20207.91
+L1782,Website Inquiry,Healthcare,India,2023-11-26,Lost,11963.85
+L1783,Referral,Healthcare,India,2024-11-06,Lost,18181.51
+L1784,Referral,Education,Europe,2025-04-23,Lost,47673.38
+L1785,LinkedIn Outreach,Education,Latin America,2025-10-11,Converted,47303.67
+L1786,Paid Ads,Logistics,North America,2024-08-13,Open,18064.85
+L1787,LinkedIn Outreach,Finance,Asia Pacific,2025-03-31,Lost,7843.69
+L1788,Website Inquiry,Energy,Middle East,2023-03-17,Open,16818.07
+L1789,Referral,Retail,Europe,2025-07-20,Converted,41057.51
+L1790,Industry Conference,Manufacturing,Asia Pacific,2023-06-30,Lost,20075.65
+L1791,LinkedIn Outreach,Media,Asia Pacific,2024-10-06,Open,30183.89
+L1792,LinkedIn Outreach,Manufacturing,Latin America,2024-05-31,Open,21277.65
+L1793,Cold Email,Real Estate,Middle East,2024-10-24,Open,9186.01
+L1794,Referral,Education,Asia Pacific,2023-08-26,Lost,21666.03
+L1795,Referral,Logistics,Latin America,2025-04-07,Converted,32161.05
+L1796,LinkedIn Outreach,Manufacturing,North America,2025-11-19,Converted,15576.68
+L1797,Referral,Finance,Latin America,2023-01-03,Open,31746.49
+L1798,Referral,Media,North America,2025-08-04,Open,22363.8
+L1799,LinkedIn Outreach,Manufacturing,North America,2025-04-26,Converted,30918.88
+L1800,Partner Network,Media,Asia Pacific,2023-04-22,Open,25289.44
+L1801,Cold Email,Technology,Latin America,2024-01-20,Lost,12408.84
+L1802,Cold Email,Finance,North America,2025-11-27,Open,18279.04
+L1803,LinkedIn Outreach,Retail,Middle East,2025-01-10,Open,17971.38
+L1804,Paid Ads,Healthcare,Asia Pacific,2025-10-17,Open,15181.84
+L1805,Website Inquiry,Media,Latin America,2025-06-24,Converted,24297.39
+L1806,Referral,Finance,Latin America,2023-04-16,Converted,51850.8
+L1807,Industry Conference,Media,India,2024-02-21,Converted,35971.58
+L1808,Referral,Media,Latin America,2024-06-30,Open,38324.51
+L1809,LinkedIn Outreach,Energy,Asia Pacific,2023-09-26,Lost,14686.49
+L1810,Cold Email,Energy,Middle East,2024-08-12,Converted,38635.33
+L1811,Webinar,Finance,Latin America,2025-06-16,Converted,44866.29
+L1812,Website Inquiry,Energy,India,2025-09-19,Lost,14425.68
+L1813,Industry Conference,Real Estate,Asia Pacific,2023-09-06,Converted,26695.7
+L1814,Paid Ads,Retail,North America,2023-03-01,Converted,27047.34
+L1815,Referral,Logistics,Europe,2024-05-05,Open,18971.92
+L1816,LinkedIn Outreach,Finance,Europe,2023-11-21,Open,23328.69
+L1817,Website Inquiry,Finance,North America,2024-09-28,Lost,27706.01
+L1818,Website Inquiry,Real Estate,Latin America,2023-01-29,Lost,19633.11
+L1819,Website Inquiry,Education,Europe,2025-04-15,Lost,35137.13
+L1820,Webinar,Education,Europe,2023-07-10,Converted,10390.26
+L1821,Industry Conference,Energy,North America,2024-04-05,Lost,17930.8
+L1822,Industry Conference,Logistics,Latin America,2023-08-21,Lost,30480.7
+L1823,LinkedIn Outreach,Energy,Latin America,2025-08-03,Lost,49176.54
+L1824,Webinar,Technology,North America,2023-08-29,Open,36220.1
+L1825,Paid Ads,Technology,Latin America,2023-11-12,Converted,23087.76
+L1826,Webinar,Healthcare,Latin America,2025-10-17,Lost,20121.56
+L1827,Referral,Technology,Asia Pacific,2024-08-20,Lost,18462.95
+L1828,Industry Conference,Education,Asia Pacific,2025-11-08,Converted,18520.53
+L1829,Referral,Retail,North America,2024-07-13,Open,7234.94
+L1830,LinkedIn Outreach,Technology,Middle East,2025-04-30,Lost,48189.27
+L1831,Referral,Energy,Europe,2025-09-15,Open,20898.43
+L1832,Industry Conference,Media,Asia Pacific,2025-08-25,Lost,13936.76
+L1833,Industry Conference,Finance,Europe,2024-05-14,Lost,26489.21
+L1834,Referral,Retail,India,2025-07-24,Open,14541.95
+L1835,Website Inquiry,Retail,North America,2023-10-24,Lost,33506.98
+L1836,Website Inquiry,Energy,Middle East,2025-02-24,Converted,14177.92
+L1837,Website Inquiry,Finance,India,2024-01-26,Lost,31163.99
+L1838,Referral,Education,India,2025-11-06,Open,18322.79
+L1839,Website Inquiry,Retail,Latin America,2023-10-07,Open,24769.69
+L1840,Partner Network,Healthcare,India,2023-05-23,Lost,32328.43
+L1841,Referral,Energy,North America,2024-07-19,Open,16177.16
+L1842,Referral,Retail,Asia Pacific,2025-04-29,Lost,31945.33
+L1843,Website Inquiry,Logistics,North America,2024-11-27,Converted,7436.31
+L1844,Paid Ads,Finance,Asia Pacific,2025-11-05,Lost,43178.33
+L1845,Industry Conference,Technology,India,2024-07-01,Lost,34642.22
+L1846,Industry Conference,Retail,India,2023-01-06,Lost,20529.8
+L1847,Website Inquiry,Energy,Middle East,2024-08-02,Converted,37675.01
+L1848,Cold Email,Technology,Asia Pacific,2024-09-03,Open,35768.15
+L1849,Referral,Healthcare,India,2025-09-29,Open,21494.25
+L1850,Industry Conference,Technology,Latin America,2023-11-01,Lost,21376.63
+L1851,Webinar,Logistics,Europe,2025-07-03,Converted,13012.89
+L1852,Industry Conference,Education,Middle East,2025-09-18,Lost,22084.7
+L1853,Webinar,Retail,North America,2024-12-07,Converted,9009.88
+L1854,Partner Network,Manufacturing,Middle East,2024-11-11,Lost,30974.41
+L1855,Referral,Manufacturing,Europe,2025-02-11,Lost,31302.69
+L1856,Webinar,Technology,Asia Pacific,2025-07-21,Lost,7507.26
+L1857,Referral,Real Estate,North America,2024-10-21,Open,41159.11
+L1858,Cold Email,Finance,North America,2024-01-22,Open,15425.63
+L1859,Referral,Manufacturing,Asia Pacific,2024-05-04,Lost,73017.33
+L1860,Referral,Real Estate,Middle East,2025-02-23,Converted,24128.9
+L1861,Website Inquiry,Manufacturing,India,2024-04-23,Open,41355.88
+L1862,LinkedIn Outreach,Real Estate,Middle East,2025-04-21,Open,12781.35
+L1863,Website Inquiry,Finance,Europe,2023-03-31,Open,18301.82
+L1864,Cold Email,Media,Latin America,2024-10-13,Lost,16133.67
+L1865,Referral,Manufacturing,India,2025-08-26,Open,8912.09
+L1866,Referral,Logistics,Middle East,2025-02-19,Lost,10409.89
+L1867,Cold Email,Retail,Latin America,2025-03-01,Lost,20122.92
+L1868,LinkedIn Outreach,Real Estate,Latin America,2023-11-08,Converted,26034.56
+L1869,Partner Network,Retail,Asia Pacific,2025-10-11,Converted,12028.9
+L1870,Industry Conference,Energy,Europe,2023-03-17,Lost,17717.92
+L1871,Webinar,Energy,Europe,2023-09-16,Lost,14501.21
+L1872,Industry Conference,Finance,Europe,2025-10-25,Open,20815.92
+L1873,Website Inquiry,Real Estate,India,2024-11-10,Lost,29818.16
+L1874,Industry Conference,Healthcare,North America,2023-07-25,Lost,22677.46
+L1875,LinkedIn Outreach,Energy,India,2025-06-20,Lost,15765.93
+L1876,LinkedIn Outreach,Finance,Middle East,2023-07-24,Open,35190.69
+L1877,Partner Network,Energy,Latin America,2025-12-13,Open,25614.58
+L1878,Website Inquiry,Energy,Latin America,2025-07-24,Lost,23014.96
+L1879,Partner Network,Healthcare,North America,2023-02-01,Lost,12113.71
+L1880,Webinar,Manufacturing,Middle East,2023-10-23,Lost,33384.14
+L1881,Webinar,Technology,North America,2025-04-19,Open,26897.43
+L1882,Webinar,Media,Latin America,2023-11-13,Lost,27592.3
+L1883,Website Inquiry,Energy,India,2023-06-03,Lost,19127.58
+L1884,LinkedIn Outreach,Energy,Europe,2025-08-19,Converted,17382.19
+L1885,Cold Email,Logistics,Latin America,2024-06-26,Lost,48310.44
+L1886,Website Inquiry,Media,Asia Pacific,2024-11-24,Open,17244.22
+L1887,Industry Conference,Healthcare,Europe,2025-03-25,Lost,10786.4
+L1888,Industry Conference,Retail,Latin America,2023-06-14,Lost,23598.11
+L1889,Industry Conference,Real Estate,India,2024-11-03,Lost,21402.26
+L1890,Website Inquiry,Energy,North America,2025-12-28,Converted,35968.15
+L1891,Referral,Technology,Europe,2025-02-17,Converted,19883.68
+L1892,Website Inquiry,Real Estate,India,2024-10-10,Converted,29350.04
+L1893,Referral,Media,Middle East,2025-09-26,Lost,42537.32
+L1894,Webinar,Real Estate,Asia Pacific,2023-03-15,Open,26120.9
+L1895,LinkedIn Outreach,Manufacturing,Europe,2023-05-21,Lost,12453.08
+L1896,Referral,Energy,North America,2024-04-25,Lost,7291.74
+L1897,Referral,Real Estate,Middle East,2024-08-11,Converted,26488.33
+L1898,Industry Conference,Retail,India,2024-04-10,Lost,17877.77
+L1899,Industry Conference,Retail,Asia Pacific,2023-07-05,Lost,24406.82
+L1900,LinkedIn Outreach,Energy,North America,2025-06-07,Lost,21484.15
+L1901,Referral,Education,India,2023-07-21,Lost,10656.23
+L1902,Website Inquiry,Retail,India,2023-07-25,Lost,19826.39
+L1903,LinkedIn Outreach,Real Estate,Europe,2025-06-27,Open,12066.47
+L1904,Industry Conference,Finance,Europe,2023-12-07,Open,16562.81
+L1905,Industry Conference,Retail,North America,2024-09-05,Converted,33330.52
+L1906,Website Inquiry,Media,Latin America,2023-03-01,Converted,22339.87
+L1907,LinkedIn Outreach,Education,Latin America,2023-04-05,Lost,28485.64
+L1908,Paid Ads,Real Estate,India,2024-10-26,Lost,23254.86
+L1909,Website Inquiry,Healthcare,Europe,2023-04-25,Lost,18536.3
+L1910,Industry Conference,Logistics,Asia Pacific,2024-08-23,Open,24441.25
+L1911,Referral,Healthcare,Asia Pacific,2025-01-04,Lost,8123.0
+L1912,Website Inquiry,Manufacturing,India,2025-02-06,Open,31027.31
+L1913,Referral,Logistics,Europe,2025-06-01,Lost,13724.31
+L1914,Cold Email,Manufacturing,North America,2023-10-26,Open,27613.32
+L1915,Paid Ads,Logistics,North America,2024-05-15,Open,18158.37
+L1916,Website Inquiry,Logistics,North America,2025-12-23,Lost,10660.2
+L1917,Referral,Finance,Asia Pacific,2025-04-23,Converted,15035.63
+L1918,Referral,Technology,Europe,2024-01-04,Converted,27683.65
+L1919,Website Inquiry,Media,Europe,2023-12-15,Lost,55983.82
+L1920,Referral,Healthcare,Asia Pacific,2023-12-25,Converted,20793.74
+L1921,Referral,Retail,North America,2023-06-11,Open,52709.62
+L1922,Partner Network,Real Estate,North America,2025-02-22,Converted,8110.23
+L1923,Website Inquiry,Education,India,2024-05-08,Converted,18887.06
+L1924,LinkedIn Outreach,Media,Latin America,2025-10-16,Open,20802.34
+L1925,Webinar,Manufacturing,Middle East,2023-10-21,Lost,28396.74
+L1926,Referral,Finance,Latin America,2024-04-20,Lost,15350.94
+L1927,Paid Ads,Manufacturing,Europe,2025-08-02,Open,25569.27
+L1928,LinkedIn Outreach,Technology,Europe,2024-06-04,Open,19374.84
+L1929,Webinar,Education,Europe,2025-07-30,Lost,38485.67
+L1930,Industry Conference,Finance,Latin America,2024-06-06,Lost,23608.8
+L1931,Webinar,Manufacturing,Middle East,2023-01-20,Converted,69960.08
+L1932,Paid Ads,Technology,India,2025-08-10,Converted,19454.88
+L1933,LinkedIn Outreach,Real Estate,Latin America,2024-08-12,Open,37265.01
+L1934,Paid Ads,Real Estate,Middle East,2023-11-20,Lost,43072.99
+L1935,Website Inquiry,Manufacturing,North America,2023-06-01,Lost,4205.72
+L1936,Website Inquiry,Media,North America,2025-06-23,Lost,30833.76
+L1937,LinkedIn Outreach,Education,Europe,2024-12-08,Converted,10538.19
+L1938,Cold Email,Energy,Asia Pacific,2024-09-04,Lost,19091.19
+L1939,Referral,Media,Europe,2025-05-18,Open,11516.53
+L1940,Cold Email,Real Estate,Asia Pacific,2024-05-27,Lost,38815.64
+L1941,Cold Email,Education,Middle East,2025-07-24,Open,15830.09
+L1942,Partner Network,Technology,North America,2024-09-10,Open,7824.65
+L1943,Webinar,Finance,Latin America,2024-02-12,Converted,23897.09
+L1944,Website Inquiry,Logistics,Asia Pacific,2025-02-26,Lost,41653.82
+L1945,LinkedIn Outreach,Manufacturing,Middle East,2025-09-16,Lost,11603.6
+L1946,LinkedIn Outreach,Healthcare,North America,2023-08-07,Lost,32838.18
+L1947,Referral,Education,Latin America,2024-04-30,Converted,6570.64
+L1948,Referral,Retail,Asia Pacific,2025-02-20,Converted,43117.41
+L1949,LinkedIn Outreach,Technology,Europe,2025-01-05,Open,26379.23
+L1950,LinkedIn Outreach,Energy,Europe,2024-08-28,Open,10917.28
+L1951,Paid Ads,Logistics,Europe,2024-08-27,Open,31366.79
+L1952,Cold Email,Retail,Middle East,2023-02-14,Lost,16311.94
+L1953,LinkedIn Outreach,Energy,Europe,2025-03-21,Converted,13020.68
+L1954,Cold Email,Healthcare,India,2024-07-16,Lost,16122.49
+L1955,Referral,Real Estate,North America,2023-01-17,Lost,29811.71
+L1956,Website Inquiry,Media,Middle East,2023-04-11,Open,12563.39
+L1957,Industry Conference,Manufacturing,Latin America,2025-10-14,Lost,5065.77
+L1958,Website Inquiry,Finance,Europe,2024-08-09,Lost,16568.49
+L1959,Website Inquiry,Energy,North America,2024-04-16,Converted,39600.86
+L1960,Paid Ads,Logistics,Asia Pacific,2024-12-22,Lost,39340.03
+L1961,Webinar,Education,Europe,2024-03-24,Open,16110.24
+L1962,Industry Conference,Real Estate,North America,2024-01-25,Lost,15803.1
+L1963,Cold Email,Education,India,2024-05-28,Lost,15280.81
+L1964,Industry Conference,Logistics,Asia Pacific,2023-10-08,Lost,14918.03
+L1965,LinkedIn Outreach,Education,India,2023-07-18,Lost,15476.22
+L1966,Website Inquiry,Energy,Latin America,2023-03-22,Open,24481.29
+L1967,Referral,Technology,North America,2024-09-24,Lost,40072.96
+L1968,Website Inquiry,Education,India,2025-06-21,Open,12551.74
+L1969,Cold Email,Media,Latin America,2023-03-10,Open,13881.63
+L1970,LinkedIn Outreach,Healthcare,North America,2025-01-17,Open,25901.66
+L1971,Paid Ads,Finance,North America,2023-09-27,Converted,30663.28
+L1972,Webinar,Energy,India,2023-07-04,Converted,9008.42
+L1973,Partner Network,Retail,North America,2024-08-27,Lost,47348.53
+L1974,Cold Email,Logistics,Europe,2024-10-31,Lost,18210.95
+L1975,Webinar,Real Estate,North America,2025-04-30,Lost,9522.84
+L1976,Referral,Energy,Middle East,2023-12-26,Open,8748.0
+L1977,Partner Network,Technology,Latin America,2024-02-16,Lost,8435.78
+L1978,Referral,Real Estate,North America,2023-09-28,Open,36911.8
+L1979,Partner Network,Media,Middle East,2025-01-19,Open,22434.15
+L1980,LinkedIn Outreach,Logistics,North America,2025-12-23,Lost,37079.0
+L1981,Webinar,Real Estate,North America,2025-10-24,Converted,20299.81
+L1982,Paid Ads,Education,India,2024-07-12,Lost,36566.21
+L1983,Referral,Energy,Europe,2023-12-03,Lost,20037.79
+L1984,Website Inquiry,Healthcare,Latin America,2024-06-10,Converted,2672.52
+L1985,Paid Ads,Logistics,Europe,2025-09-13,Open,28337.01
+L1986,Website Inquiry,Manufacturing,Asia Pacific,2024-08-27,Open,21018.84
+L1987,Webinar,Media,India,2024-11-24,Open,19409.8
+L1988,Cold Email,Finance,India,2023-08-24,Lost,13248.25
+L1989,Website Inquiry,Logistics,Europe,2025-08-17,Converted,30286.33
+L1990,LinkedIn Outreach,Technology,India,2023-06-04,Converted,11634.67
+L1991,LinkedIn Outreach,Energy,Europe,2023-10-16,Open,30261.22
+L1992,Partner Network,Education,India,2024-04-07,Lost,22955.49
+L1993,Website Inquiry,Finance,North America,2025-03-24,Open,30664.66
+L1994,Cold Email,Finance,Europe,2025-01-19,Lost,23970.82
+L1995,Website Inquiry,Media,Europe,2023-07-04,Lost,38549.17
+L1996,Cold Email,Real Estate,Middle East,2025-03-19,Converted,26966.14
+L1997,Webinar,Technology,India,2023-01-29,Lost,23203.74
+L1998,Paid Ads,Real Estate,India,2024-06-25,Converted,4685.23
+L1999,Website Inquiry,Education,Europe,2023-09-11,Open,39323.18
+L2000,Webinar,Finance,North America,2025-07-20,Lost,8378.59
+L2001,Partner Network,Technology,North America,2025-01-24,Open,10046.25
+L2002,Cold Email,Technology,Latin America,2024-06-20,Converted,32106.12
+L2003,Paid Ads,Retail,North America,2025-02-19,Converted,22012.75
+L2004,LinkedIn Outreach,Energy,India,2025-01-30,Converted,8598.83
+L2005,Referral,Finance,Middle East,2023-08-10,Open,15791.08
+L2006,Webinar,Finance,Europe,2024-04-23,Open,38298.01
+L2007,Website Inquiry,Technology,Asia Pacific,2025-08-23,Converted,23607.0
+L2008,Webinar,Real Estate,Middle East,2023-02-21,Lost,22292.95
+L2009,Webinar,Finance,Asia Pacific,2024-11-02,Open,14751.45
+L2010,Referral,Technology,Middle East,2024-03-29,Lost,32674.0
+L2011,Webinar,Finance,North America,2023-05-10,Converted,20615.38
+L2012,Website Inquiry,Technology,India,2025-08-08,Converted,29674.72
+L2013,Cold Email,Retail,Asia Pacific,2024-09-10,Lost,13922.76
+L2014,Industry Conference,Energy,Middle East,2025-04-16,Open,56135.49
+L2015,Paid Ads,Technology,India,2023-08-27,Converted,41758.47
+L2016,Referral,Finance,Asia Pacific,2023-10-14,Lost,23478.43
+L2017,Website Inquiry,Education,Europe,2023-04-03,Open,26115.72
+L2018,Industry Conference,Energy,Middle East,2023-03-18,Converted,15873.06
+L2019,Partner Network,Retail,Europe,2024-09-15,Lost,30858.15
+L2020,Industry Conference,Technology,North America,2025-10-05,Open,5373.25
+L2021,Referral,Education,Europe,2023-08-26,Lost,46986.41
+L2022,LinkedIn Outreach,Technology,Europe,2023-07-19,Converted,29963.28
+L2023,Website Inquiry,Real Estate,Latin America,2024-04-25,Converted,12407.05
+L2024,Partner Network,Finance,Middle East,2023-10-05,Converted,46416.1
+L2025,LinkedIn Outreach,Logistics,North America,2025-03-06,Open,53726.66
+L2026,LinkedIn Outreach,Media,Europe,2025-07-18,Converted,26830.03
+L2027,Paid Ads,Healthcare,India,2025-01-29,Converted,14053.86
+L2028,Referral,Real Estate,Asia Pacific,2025-05-08,Lost,22473.55
+L2029,Paid Ads,Education,Europe,2023-11-13,Converted,28774.92
+L2030,Industry Conference,Real Estate,North America,2025-04-29,Lost,25711.23
+L2031,Webinar,Manufacturing,Europe,2023-07-22,Open,12408.1
+L2032,LinkedIn Outreach,Technology,Asia Pacific,2025-09-29,Lost,28514.97
+L2033,Referral,Technology,North America,2025-04-15,Lost,38077.84
+L2034,Partner Network,Healthcare,Middle East,2024-07-26,Lost,10767.85
+L2035,Webinar,Healthcare,North America,2023-03-09,Open,11522.06
+L2036,Partner Network,Manufacturing,Middle East,2025-01-28,Lost,15518.16
+L2037,Referral,Finance,North America,2024-03-20,Converted,19630.18
+L2038,Partner Network,Media,Asia Pacific,2025-06-27,Lost,33087.92
+L2039,Partner Network,Logistics,Asia Pacific,2025-06-29,Lost,37869.86
+L2040,Industry Conference,Logistics,North America,2024-04-28,Open,13715.93
+L2041,Partner Network,Retail,Europe,2025-01-12,Converted,24373.96
+L2042,Webinar,Retail,Asia Pacific,2023-07-23,Lost,37117.65
+L2043,Industry Conference,Finance,Middle East,2025-01-22,Open,57721.99
+L2044,Referral,Retail,Middle East,2025-01-04,Converted,24309.1
+L2045,Website Inquiry,Retail,India,2023-05-05,Open,24992.23
+L2046,Referral,Manufacturing,Latin America,2025-03-26,Lost,26912.93
+L2047,Website Inquiry,Manufacturing,Latin America,2024-07-19,Lost,18547.43
+L2048,Website Inquiry,Retail,Latin America,2024-01-24,Converted,23366.75
+L2049,Referral,Real Estate,Middle East,2023-09-08,Lost,6263.03
+L2050,LinkedIn Outreach,Energy,India,2025-07-20,Converted,15920.48
+L2051,Referral,Energy,Latin America,2023-07-07,Open,28293.02
+L2052,Partner Network,Finance,Latin America,2024-03-10,Converted,13270.92
+L2053,Paid Ads,Logistics,North America,2023-02-13,Converted,33472.3
+L2054,Referral,Healthcare,North America,2023-04-14,Converted,7706.99
+L2055,Paid Ads,Finance,North America,2024-11-14,Lost,32833.36
+L2056,Cold Email,Retail,Europe,2024-05-13,Converted,32789.47
+L2057,LinkedIn Outreach,Manufacturing,Latin America,2023-09-15,Lost,58236.06
+L2058,Referral,Technology,Europe,2024-02-25,Open,18157.18
+L2059,Cold Email,Real Estate,India,2023-05-21,Open,22022.72
+L2060,Partner Network,Education,Middle East,2024-02-29,Converted,44728.77
+L2061,Industry Conference,Manufacturing,Latin America,2024-03-18,Converted,41918.99
+L2062,Referral,Energy,Middle East,2024-04-22,Converted,35923.44
+L2063,Referral,Manufacturing,North America,2024-11-03,Lost,26157.74
+L2064,Website Inquiry,Real Estate,Latin America,2023-10-30,Open,44130.38
+L2065,LinkedIn Outreach,Healthcare,Asia Pacific,2023-01-06,Converted,68455.07
+L2066,LinkedIn Outreach,Retail,Europe,2024-07-21,Lost,29611.91
+L2067,LinkedIn Outreach,Technology,Europe,2023-10-24,Lost,22571.62
+L2068,Partner Network,Energy,Latin America,2023-09-24,Lost,31387.9
+L2069,Paid Ads,Energy,North America,2024-05-28,Lost,24134.39
+L2070,Website Inquiry,Media,Europe,2023-12-24,Lost,19010.86
+L2071,Webinar,Logistics,North America,2023-08-14,Lost,33542.93
+L2072,LinkedIn Outreach,Healthcare,India,2023-02-22,Lost,16766.28
+L2073,Website Inquiry,Energy,Middle East,2023-09-27,Lost,29309.74
+L2074,LinkedIn Outreach,Logistics,Asia Pacific,2023-01-31,Converted,8821.08
+L2075,Industry Conference,Energy,Middle East,2025-01-03,Open,48023.25
+L2076,Paid Ads,Retail,Middle East,2024-05-02,Lost,14279.14
+L2077,Industry Conference,Logistics,India,2024-10-25,Open,9939.73
+L2078,Website Inquiry,Real Estate,Europe,2023-02-02,Lost,41207.48
+L2079,Industry Conference,Media,Asia Pacific,2023-12-23,Converted,45020.1
+L2080,Referral,Retail,Europe,2024-06-27,Converted,25887.9
+L2081,Webinar,Real Estate,Latin America,2023-04-18,Lost,20925.24
+L2082,Cold Email,Technology,Middle East,2023-09-17,Lost,18391.23
+L2083,Website Inquiry,Healthcare,Latin America,2025-05-12,Converted,25177.86
+L2084,Cold Email,Healthcare,North America,2025-12-13,Converted,21539.84
+L2085,Industry Conference,Education,Middle East,2023-08-21,Open,20183.12
+L2086,Referral,Education,Europe,2023-05-11,Open,13431.97
+L2087,Industry Conference,Logistics,Middle East,2025-09-02,Lost,11305.03
+L2088,LinkedIn Outreach,Healthcare,North America,2025-07-07,Converted,23020.38
+L2089,Industry Conference,Logistics,India,2025-01-11,Lost,24787.55
+L2090,Webinar,Education,Latin America,2025-11-17,Converted,14738.33
+L2091,Partner Network,Technology,Latin America,2023-08-12,Open,15913.62
+L2092,Cold Email,Energy,Europe,2025-07-14,Open,24757.3
+L2093,Cold Email,Real Estate,Middle East,2025-10-28,Open,13233.18
+L2094,Referral,Manufacturing,Europe,2024-03-29,Lost,36609.91
+L2095,Partner Network,Logistics,India,2023-03-30,Lost,28726.03
+L2096,LinkedIn Outreach,Technology,Middle East,2025-12-03,Lost,14662.13
+L2097,Website Inquiry,Real Estate,Middle East,2024-09-09,Lost,27996.33
+L2098,LinkedIn Outreach,Healthcare,Europe,2025-07-27,Converted,13417.13
+L2099,Referral,Energy,Europe,2023-03-05,Lost,32865.15
+L2100,Industry Conference,Real Estate,North America,2023-05-05,Lost,13716.85
+L2101,Referral,Media,India,2025-09-07,Converted,20710.85
+L2102,Partner Network,Education,North America,2025-04-02,Converted,23741.62
+L2103,LinkedIn Outreach,Real Estate,Latin America,2025-05-23,Converted,44681.97
+L2104,Referral,Manufacturing,Middle East,2023-08-10,Converted,14216.56
+L2105,Cold Email,Technology,Europe,2025-10-01,Lost,13892.22
+L2106,Referral,Energy,Middle East,2025-06-27,Lost,9159.55
+L2107,LinkedIn Outreach,Retail,Middle East,2023-05-31,Converted,51209.16
+L2108,Industry Conference,Real Estate,Asia Pacific,2023-06-15,Open,22402.34
+L2109,Referral,Finance,Latin America,2024-10-21,Lost,37048.09
+L2110,Webinar,Manufacturing,Asia Pacific,2023-10-31,Converted,16068.47
+L2111,Referral,Manufacturing,Middle East,2023-05-15,Lost,16892.13
+L2112,LinkedIn Outreach,Finance,Europe,2023-09-16,Lost,21476.53
+L2113,Partner Network,Media,Middle East,2024-07-17,Open,21810.19
+L2114,LinkedIn Outreach,Retail,Latin America,2024-10-27,Open,30821.69
+L2115,Referral,Education,Asia Pacific,2025-02-19,Open,22739.4
+L2116,Website Inquiry,Technology,Europe,2025-12-22,Lost,17999.06
+L2117,LinkedIn Outreach,Energy,Middle East,2024-08-26,Converted,51686.63
+L2118,Webinar,Technology,India,2025-07-18,Lost,13328.67
+L2119,LinkedIn Outreach,Retail,Latin America,2025-11-01,Lost,14260.11
+L2120,Partner Network,Technology,Latin America,2025-05-31,Converted,13435.82
+L2121,Webinar,Finance,India,2023-07-23,Converted,31419.14
+L2122,Website Inquiry,Manufacturing,Middle East,2023-08-23,Converted,27565.45
+L2123,Webinar,Technology,Latin America,2024-03-16,Converted,20228.35
+L2124,Website Inquiry,Logistics,Europe,2025-05-30,Open,13048.5
+L2125,Paid Ads,Real Estate,Middle East,2025-07-13,Open,23689.33
+L2126,Referral,Retail,Middle East,2024-04-12,Lost,33608.99
+L2127,Industry Conference,Media,Asia Pacific,2025-04-27,Lost,45592.86
+L2128,Website Inquiry,Logistics,Latin America,2024-11-25,Lost,15693.35
+L2129,Website Inquiry,Finance,Latin America,2025-07-17,Lost,20191.25
+L2130,Industry Conference,Healthcare,India,2025-03-27,Converted,27431.17
+L2131,Industry Conference,Finance,Asia Pacific,2025-05-01,Open,17901.65
+L2132,Referral,Media,Asia Pacific,2023-07-14,Lost,10048.88
+L2133,Referral,Media,Latin America,2024-10-02,Lost,20244.79
+L2134,Industry Conference,Logistics,Middle East,2025-05-24,Open,10819.61
+L2135,Industry Conference,Real Estate,Asia Pacific,2024-10-02,Lost,35040.52
+L2136,Paid Ads,Retail,India,2024-06-06,Converted,18673.99
+L2137,Partner Network,Education,Asia Pacific,2025-02-05,Open,21305.48
+L2138,Paid Ads,Manufacturing,India,2023-11-09,Open,14469.62
+L2139,Industry Conference,Logistics,Asia Pacific,2025-08-29,Open,21736.23
+L2140,LinkedIn Outreach,Media,India,2023-05-18,Converted,40201.79
+L2141,Referral,Healthcare,Asia Pacific,2023-07-06,Lost,36935.91
+L2142,Partner Network,Energy,Asia Pacific,2023-06-24,Open,11805.79
+L2143,Industry Conference,Media,Europe,2023-07-10,Open,3234.58
+L2144,Referral,Real Estate,India,2025-06-03,Lost,20327.17
+L2145,Website Inquiry,Real Estate,India,2023-07-17,Converted,18742.31
+L2146,Paid Ads,Media,India,2025-02-02,Converted,18135.43
+L2147,Cold Email,Real Estate,North America,2023-09-24,Open,16245.44
+L2148,Website Inquiry,Logistics,Asia Pacific,2023-05-03,Converted,11648.96
+L2149,Website Inquiry,Media,India,2024-11-06,Converted,60234.93
+L2150,LinkedIn Outreach,Media,Latin America,2023-09-08,Open,51186.13
+L2151,Website Inquiry,Retail,North America,2025-04-21,Converted,17722.24
+L2152,Website Inquiry,Manufacturing,Europe,2024-12-25,Open,23517.88
+L2153,Referral,Healthcare,India,2025-05-16,Open,35350.05
+L2154,Partner Network,Real Estate,India,2023-04-16,Open,23478.25
+L2155,Website Inquiry,Retail,North America,2024-08-12,Converted,16966.48
+L2156,Webinar,Education,Asia Pacific,2024-10-01,Lost,10157.64
+L2157,Webinar,Education,Latin America,2024-12-21,Converted,22140.74
+L2158,LinkedIn Outreach,Technology,Europe,2023-08-01,Converted,10916.51
+L2159,Industry Conference,Logistics,India,2025-11-05,Lost,38855.73
+L2160,Website Inquiry,Logistics,Asia Pacific,2024-03-11,Converted,21631.25
+L2161,Webinar,Finance,Latin America,2023-11-13,Lost,28541.8
+L2162,LinkedIn Outreach,Healthcare,Latin America,2025-09-14,Lost,18444.62
+L2163,Industry Conference,Media,Europe,2024-04-04,Converted,32969.96
+L2164,Industry Conference,Real Estate,Middle East,2023-08-10,Lost,15511.6
+L2165,LinkedIn Outreach,Healthcare,Latin America,2024-12-18,Converted,25518.13
+L2166,Referral,Technology,Middle East,2025-01-22,Converted,18081.65
+L2167,Industry Conference,Finance,Latin America,2023-08-24,Open,19549.03
+L2168,Partner Network,Retail,Europe,2024-07-24,Lost,35122.27
+L2169,LinkedIn Outreach,Healthcare,North America,2024-04-08,Lost,14407.58
+L2170,Industry Conference,Retail,Europe,2025-05-28,Open,26406.43
+L2171,Website Inquiry,Education,Europe,2023-02-23,Converted,41135.84
+L2172,Industry Conference,Real Estate,North America,2024-07-01,Open,34491.47
+L2173,Referral,Technology,North America,2023-03-01,Lost,15756.29
+L2174,Webinar,Media,Asia Pacific,2024-01-05,Open,28229.05
+L2175,LinkedIn Outreach,Real Estate,Latin America,2024-07-13,Open,7711.09
+L2176,Website Inquiry,Manufacturing,Asia Pacific,2024-09-24,Converted,35709.91
+L2177,Referral,Logistics,North America,2024-11-26,Lost,68353.98
+L2178,Referral,Technology,Middle East,2024-12-19,Converted,25653.71
+L2179,Cold Email,Healthcare,Middle East,2023-01-13,Open,42141.58
+L2180,LinkedIn Outreach,Real Estate,Europe,2024-01-07,Converted,9881.39
+L2181,Webinar,Energy,India,2023-10-21,Lost,12367.89
+L2182,Referral,Logistics,Europe,2025-03-31,Open,18408.42
+L2183,Website Inquiry,Logistics,Europe,2023-05-23,Converted,20235.95
+L2184,LinkedIn Outreach,Energy,India,2023-10-18,Lost,25735.49
+L2185,Referral,Finance,Latin America,2023-03-04,Converted,15797.9
+L2186,Referral,Finance,North America,2023-07-07,Open,23643.82
+L2187,Website Inquiry,Energy,Middle East,2025-12-22,Lost,35087.89
+L2188,Website Inquiry,Manufacturing,Europe,2024-03-16,Lost,28177.38
+L2189,Website Inquiry,Education,India,2025-02-09,Open,18094.01
+L2190,Cold Email,Energy,Asia Pacific,2025-05-09,Lost,31670.87
+L2191,Cold Email,Education,Europe,2025-07-18,Open,17684.25
+L2192,Referral,Real Estate,Middle East,2024-11-29,Lost,22985.5
+L2193,Website Inquiry,Manufacturing,North America,2023-11-19,Open,34202.08
+L2194,Paid Ads,Technology,Europe,2025-01-27,Lost,19958.07
+L2195,Cold Email,Education,Europe,2024-09-30,Converted,10826.5
+L2196,Industry Conference,Logistics,Latin America,2024-10-26,Converted,22658.37
+L2197,LinkedIn Outreach,Real Estate,India,2023-06-23,Converted,34351.18
+L2198,Partner Network,Logistics,Asia Pacific,2023-04-18,Converted,35905.71
+L2199,Partner Network,Manufacturing,Asia Pacific,2023-11-15,Lost,12082.44
+L2200,Cold Email,Education,North America,2023-11-19,Converted,31045.07
+L2201,Paid Ads,Retail,Middle East,2023-04-12,Lost,19341.12
+L2202,Referral,Manufacturing,North America,2023-06-17,Lost,43521.18
+L2203,Referral,Manufacturing,Europe,2024-07-11,Lost,10957.96
+L2204,Partner Network,Retail,Europe,2025-06-26,Open,30755.62
+L2205,Partner Network,Real Estate,Asia Pacific,2025-05-18,Converted,18251.56
+L2206,Referral,Education,Middle East,2025-09-21,Open,15932.73
+L2207,LinkedIn Outreach,Education,India,2025-06-24,Open,34956.91
+L2208,Referral,Logistics,Middle East,2025-04-28,Lost,37665.91
+L2209,LinkedIn Outreach,Manufacturing,Europe,2024-07-13,Converted,6354.03
+L2210,Partner Network,Manufacturing,India,2024-03-17,Open,35265.1
+L2211,Cold Email,Media,Middle East,2025-11-15,Open,21222.94
+L2212,LinkedIn Outreach,Technology,Middle East,2023-08-22,Lost,22332.26
+L2213,Website Inquiry,Manufacturing,India,2024-12-07,Converted,10610.33
+L2214,Referral,Healthcare,Europe,2025-05-30,Open,29748.56
+L2215,LinkedIn Outreach,Technology,Middle East,2023-08-16,Lost,60975.19
+L2216,Industry Conference,Healthcare,India,2024-08-03,Lost,16465.26
+L2217,Paid Ads,Education,Latin America,2025-09-23,Open,39431.09
+L2218,Webinar,Technology,Latin America,2025-12-15,Open,21911.78
+L2219,Referral,Manufacturing,Europe,2024-09-23,Lost,16821.87
+L2220,Webinar,Retail,India,2023-04-04,Converted,9433.4
+L2221,Partner Network,Logistics,Latin America,2024-03-27,Lost,42181.9
+L2222,Partner Network,Healthcare,India,2025-03-20,Open,23301.64
+L2223,Website Inquiry,Technology,Middle East,2023-04-23,Converted,17290.15
+L2224,Website Inquiry,Manufacturing,Europe,2023-01-16,Lost,18848.29
+L2225,LinkedIn Outreach,Technology,Latin America,2024-02-23,Open,30930.95
+L2226,Referral,Manufacturing,Middle East,2024-09-09,Lost,17275.05
+L2227,LinkedIn Outreach,Manufacturing,North America,2024-03-08,Lost,12984.76
+L2228,LinkedIn Outreach,Manufacturing,North America,2023-10-09,Converted,20719.74
+L2229,Website Inquiry,Media,Europe,2024-06-07,Lost,20390.41
+L2230,Partner Network,Logistics,Latin America,2024-08-15,Converted,20157.35
+L2231,Website Inquiry,Retail,Latin America,2024-11-02,Lost,17397.69
+L2232,Referral,Retail,Latin America,2023-09-03,Lost,40101.23
+L2233,Paid Ads,Technology,India,2023-01-16,Lost,71889.01
+L2234,Paid Ads,Technology,Middle East,2025-10-15,Open,12099.45
+L2235,Partner Network,Manufacturing,Latin America,2025-05-31,Lost,5724.56
+L2236,Paid Ads,Media,Middle East,2023-12-26,Converted,19406.1
+L2237,Cold Email,Manufacturing,Europe,2023-09-22,Open,6181.8
+L2238,Paid Ads,Media,Latin America,2025-02-17,Converted,8879.77
+L2239,Referral,Manufacturing,Europe,2025-12-26,Lost,16620.67
+L2240,Website Inquiry,Healthcare,Latin America,2024-04-16,Converted,30820.08
+L2241,LinkedIn Outreach,Healthcare,North America,2025-10-21,Converted,19289.45
+L2242,Referral,Education,Asia Pacific,2024-12-26,Converted,4736.93
+L2243,Referral,Manufacturing,Europe,2023-05-28,Converted,19157.1
+L2244,Industry Conference,Logistics,Latin America,2025-03-24,Converted,19911.47
+L2245,Partner Network,Education,Asia Pacific,2023-03-28,Open,20085.98
+L2246,Cold Email,Technology,Europe,2025-06-12,Lost,37187.8
+L2247,Referral,Real Estate,India,2023-02-08,Lost,34145.5
+L2248,Partner Network,Manufacturing,Latin America,2025-07-30,Converted,22840.6
+L2249,Industry Conference,Healthcare,India,2023-06-09,Open,55122.9
+L2250,Website Inquiry,Real Estate,North America,2024-10-03,Converted,16596.07
+L2251,Industry Conference,Media,Latin America,2025-05-29,Open,20578.19
+L2252,LinkedIn Outreach,Real Estate,North America,2025-04-08,Lost,21720.87
+L2253,LinkedIn Outreach,Logistics,Asia Pacific,2025-05-05,Lost,9371.44
+L2254,Webinar,Manufacturing,Europe,2024-08-15,Open,21956.32
+L2255,LinkedIn Outreach,Retail,Middle East,2023-08-24,Open,8321.15
+L2256,Website Inquiry,Real Estate,North America,2025-04-09,Lost,15213.19
+L2257,Webinar,Retail,Middle East,2023-02-12,Open,23369.76
+L2258,Industry Conference,Media,Middle East,2024-10-27,Lost,10288.59
+L2259,Referral,Education,Europe,2023-12-18,Open,26014.84
+L2260,Referral,Retail,Asia Pacific,2025-07-31,Lost,13910.36
+L2261,Referral,Education,Europe,2025-01-11,Converted,18060.45
+L2262,Industry Conference,Healthcare,Latin America,2023-06-30,Lost,28317.09
+L2263,Website Inquiry,Manufacturing,North America,2025-06-13,Open,21068.44
+L2264,Referral,Real Estate,Middle East,2023-08-05,Lost,25712.02
+L2265,Paid Ads,Healthcare,Europe,2024-05-13,Lost,27445.46
+L2266,Cold Email,Healthcare,Europe,2025-06-11,Lost,20889.73
+L2267,LinkedIn Outreach,Energy,Europe,2025-03-31,Open,26459.93
+L2268,Cold Email,Finance,North America,2025-12-09,Open,15074.16
+L2269,Industry Conference,Logistics,Asia Pacific,2023-06-11,Lost,28143.09
+L2270,Referral,Education,Europe,2025-03-21,Open,19471.62
+L2271,LinkedIn Outreach,Energy,North America,2024-09-27,Converted,40615.6
+L2272,Partner Network,Finance,Middle East,2024-11-26,Converted,23619.82
+L2273,Website Inquiry,Logistics,Latin America,2024-03-29,Lost,16261.16
+L2274,Cold Email,Education,India,2024-11-13,Open,28390.82
+L2275,Website Inquiry,Manufacturing,North America,2023-12-11,Lost,41489.94
+L2276,Referral,Logistics,India,2023-06-06,Lost,17063.07
+L2277,Referral,Real Estate,Europe,2025-11-11,Converted,15538.75
+L2278,Website Inquiry,Healthcare,Europe,2023-08-22,Lost,3546.48
+L2279,LinkedIn Outreach,Finance,North America,2025-12-22,Open,23590.06
+L2280,Referral,Finance,India,2025-11-10,Open,18460.69
+L2281,Webinar,Finance,Europe,2024-02-02,Open,28331.59
+L2282,Paid Ads,Education,Middle East,2024-12-16,Open,28638.71
+L2283,Partner Network,Real Estate,Asia Pacific,2024-12-20,Lost,9626.68
+L2284,Webinar,Logistics,Asia Pacific,2023-10-30,Lost,34071.39
+L2285,LinkedIn Outreach,Healthcare,Europe,2024-04-28,Open,14320.29
+L2286,Paid Ads,Real Estate,India,2023-07-30,Lost,17114.59
+L2287,Referral,Energy,Latin America,2023-10-27,Lost,4940.7
+L2288,Paid Ads,Manufacturing,Europe,2024-06-08,Lost,26090.13
+L2289,Paid Ads,Retail,Latin America,2024-02-09,Lost,11639.45
+L2290,Industry Conference,Real Estate,Latin America,2023-12-22,Lost,15625.9
+L2291,Paid Ads,Energy,India,2023-11-10,Lost,11022.58
+L2292,Cold Email,Healthcare,Latin America,2023-06-04,Open,35541.45
+L2293,LinkedIn Outreach,Retail,Middle East,2023-12-29,Open,17908.92
+L2294,Website Inquiry,Retail,India,2025-10-08,Converted,10400.62
+L2295,Cold Email,Real Estate,Europe,2025-08-08,Lost,10836.81
+L2296,Referral,Finance,Middle East,2025-07-08,Lost,32666.8
+L2297,Industry Conference,Technology,North America,2024-10-23,Lost,13610.3
+L2298,Paid Ads,Healthcare,Asia Pacific,2024-10-09,Open,16904.41
+L2299,Referral,Finance,Europe,2023-11-06,Open,22434.53
+L2300,Partner Network,Healthcare,Europe,2025-06-19,Lost,18578.92
+L2301,Webinar,Technology,Europe,2023-05-20,Converted,6963.18
+L2302,Paid Ads,Manufacturing,Middle East,2025-08-18,Lost,29862.87
+L2303,Paid Ads,Technology,North America,2025-06-24,Open,19313.74
+L2304,Cold Email,Media,India,2024-09-12,Open,25562.76
+L2305,Paid Ads,Real Estate,North America,2024-07-16,Converted,30964.23
+L2306,Partner Network,Real Estate,Middle East,2023-04-26,Open,5959.22
+L2307,Referral,Energy,Europe,2024-12-21,Converted,31107.62
+L2308,Website Inquiry,Finance,Asia Pacific,2025-11-05,Lost,64998.99
+L2309,Industry Conference,Energy,Europe,2023-06-01,Converted,26952.9
+L2310,LinkedIn Outreach,Media,India,2024-09-27,Lost,40934.67
+L2311,Industry Conference,Technology,Latin America,2025-08-03,Converted,34944.05
+L2312,Industry Conference,Real Estate,Asia Pacific,2025-07-14,Open,30538.05
+L2313,Referral,Education,Europe,2023-03-19,Converted,35561.89
+L2314,Cold Email,Technology,Asia Pacific,2023-04-27,Open,38564.21
+L2315,Partner Network,Technology,Latin America,2025-01-25,Open,39327.23
+L2316,Website Inquiry,Media,North America,2024-08-10,Open,10819.62
+L2317,Referral,Manufacturing,Middle East,2023-06-07,Converted,36650.63
+L2318,Referral,Healthcare,Europe,2023-07-04,Lost,19166.46
+L2319,Website Inquiry,Media,India,2025-11-04,Lost,40030.44
+L2320,Paid Ads,Healthcare,North America,2025-02-26,Lost,28142.65
+L2321,LinkedIn Outreach,Real Estate,Europe,2025-08-05,Lost,10726.4
+L2322,Industry Conference,Media,North America,2023-03-26,Converted,42762.4
+L2323,LinkedIn Outreach,Healthcare,India,2025-07-10,Lost,14358.79
+L2324,LinkedIn Outreach,Energy,Europe,2024-01-21,Converted,18668.13
+L2325,Webinar,Media,Latin America,2024-10-20,Lost,47734.15
+L2326,Partner Network,Real Estate,Latin America,2025-09-01,Lost,23700.19
+L2327,Referral,Media,India,2025-10-23,Converted,18237.51
+L2328,Website Inquiry,Real Estate,Asia Pacific,2023-11-05,Open,21150.34
+L2329,Referral,Media,India,2023-05-07,Open,18030.83
+L2330,Website Inquiry,Healthcare,Asia Pacific,2025-07-11,Open,32635.91
+L2331,Industry Conference,Manufacturing,Europe,2023-07-31,Open,18327.34
+L2332,Referral,Logistics,Asia Pacific,2024-12-04,Lost,21528.48
+L2333,LinkedIn Outreach,Healthcare,Europe,2023-06-22,Converted,29344.22
+L2334,Website Inquiry,Finance,Europe,2025-10-30,Converted,27720.06
+L2335,Webinar,Retail,Middle East,2023-12-20,Open,15025.08
+L2336,Paid Ads,Manufacturing,Europe,2023-03-22,Lost,32834.35
+L2337,Referral,Energy,Asia Pacific,2024-05-22,Open,16582.33
+L2338,Partner Network,Technology,Middle East,2025-06-15,Lost,12213.47
+L2339,Website Inquiry,Healthcare,Middle East,2025-06-18,Lost,7391.65
+L2340,Website Inquiry,Media,Europe,2025-12-09,Lost,20023.13
+L2341,Partner Network,Healthcare,India,2025-12-06,Open,8385.64
+L2342,Webinar,Education,India,2023-11-22,Converted,13877.54
+L2343,Paid Ads,Manufacturing,Latin America,2025-01-15,Converted,21814.14
+L2344,Cold Email,Logistics,Middle East,2025-02-02,Converted,38147.2
+L2345,Website Inquiry,Energy,Europe,2024-08-02,Open,18932.08
+L2346,Partner Network,Education,India,2025-03-04,Lost,9497.96
+L2347,LinkedIn Outreach,Real Estate,Europe,2025-04-17,Lost,20780.82
+L2348,Cold Email,Education,Europe,2024-11-23,Converted,37410.22
+L2349,Website Inquiry,Healthcare,Middle East,2023-04-18,Lost,18700.37
+L2350,Industry Conference,Energy,Latin America,2024-11-16,Converted,41372.54
+L2351,LinkedIn Outreach,Healthcare,Middle East,2023-05-15,Open,21749.84
+L2352,Referral,Real Estate,North America,2024-11-06,Open,31166.87
+L2353,Webinar,Technology,India,2023-07-13,Converted,24605.69
+L2354,Referral,Energy,India,2025-03-02,Open,40378.72
+L2355,Cold Email,Technology,India,2024-08-04,Converted,56948.38
+L2356,LinkedIn Outreach,Manufacturing,Asia Pacific,2024-05-31,Converted,17032.14
+L2357,Referral,Manufacturing,Europe,2023-11-04,Open,23874.84
+L2358,Referral,Technology,Middle East,2024-11-13,Lost,38133.49
+L2359,Referral,Manufacturing,India,2023-06-16,Open,25045.88
+L2360,Webinar,Energy,North America,2023-10-17,Converted,7160.33
+L2361,LinkedIn Outreach,Media,India,2024-12-17,Lost,18855.22
+L2362,Paid Ads,Finance,Latin America,2024-09-27,Open,24937.08
+L2363,Cold Email,Manufacturing,Europe,2025-03-13,Open,45868.69
+L2364,Website Inquiry,Manufacturing,Europe,2023-09-22,Converted,23211.13
+L2365,Cold Email,Healthcare,Middle East,2023-06-23,Lost,13359.18
+L2366,Cold Email,Technology,Asia Pacific,2024-09-26,Open,25239.83
+L2367,Partner Network,Retail,Middle East,2025-02-10,Converted,43575.55
+L2368,LinkedIn Outreach,Logistics,India,2024-11-03,Lost,15597.14
+L2369,Website Inquiry,Education,Latin America,2023-09-19,Lost,16699.81
+L2370,Webinar,Manufacturing,North America,2025-12-14,Converted,15729.47
+L2371,Paid Ads,Education,Middle East,2023-07-11,Lost,10261.69
+L2372,Webinar,Energy,Asia Pacific,2025-05-17,Converted,22678.39
+L2373,Website Inquiry,Retail,Middle East,2025-11-07,Open,21321.72
+L2374,Partner Network,Logistics,Europe,2025-01-11,Lost,7668.84
+L2375,Website Inquiry,Technology,India,2023-02-07,Converted,13946.67
+L2376,Website Inquiry,Finance,India,2025-01-12,Open,24228.97
+L2377,LinkedIn Outreach,Logistics,India,2024-09-24,Open,30798.96
+L2378,Cold Email,Logistics,India,2024-01-05,Lost,35014.62
+L2379,Referral,Finance,India,2024-03-14,Open,32048.18
+L2380,LinkedIn Outreach,Media,India,2024-11-30,Lost,21980.31
+L2381,Webinar,Technology,North America,2025-09-22,Lost,9264.59
+L2382,LinkedIn Outreach,Healthcare,Asia Pacific,2024-01-29,Converted,19512.09
+L2383,Referral,Education,India,2024-04-08,Lost,4426.34
+L2384,Referral,Manufacturing,Asia Pacific,2023-10-09,Open,24288.46
+L2385,Paid Ads,Logistics,Latin America,2023-11-14,Lost,15304.27
+L2386,Cold Email,Energy,India,2023-06-08,Converted,5854.8
+L2387,Website Inquiry,Finance,Middle East,2024-08-28,Lost,26576.68
+L2388,Partner Network,Education,India,2023-07-27,Converted,43316.04
+L2389,Webinar,Retail,Europe,2025-11-05,Open,8454.03
+L2390,LinkedIn Outreach,Finance,North America,2025-12-14,Lost,27682.16
+L2391,Industry Conference,Retail,Middle East,2023-03-19,Lost,17782.82
+L2392,Partner Network,Technology,Middle East,2024-11-20,Lost,14351.62
+L2393,Industry Conference,Logistics,Europe,2023-09-26,Open,14369.38
+L2394,Referral,Energy,India,2025-02-10,Lost,17780.53
+L2395,Webinar,Manufacturing,North America,2023-11-12,Converted,17745.63
+L2396,Cold Email,Retail,Middle East,2023-11-29,Open,21526.96
+L2397,LinkedIn Outreach,Education,North America,2024-01-06,Lost,13578.84
+L2398,Website Inquiry,Media,Middle East,2023-12-06,Open,15170.23
+L2399,Referral,Technology,India,2025-06-15,Open,28983.42
+L2400,Referral,Media,Latin America,2023-03-31,Lost,12898.44
+L2401,Partner Network,Technology,Middle East,2025-04-21,Lost,25089.95
+L2402,Referral,Healthcare,Latin America,2025-01-16,Lost,18274.84
+L2403,Website Inquiry,Education,Middle East,2024-05-01,Converted,16312.87
+L2404,Cold Email,Media,Asia Pacific,2025-06-28,Open,50170.03
+L2405,Referral,Energy,India,2024-08-06,Open,10401.83
+L2406,Paid Ads,Logistics,Europe,2025-07-08,Converted,44789.34
+L2407,LinkedIn Outreach,Finance,Latin America,2024-04-24,Converted,33027.67
+L2408,LinkedIn Outreach,Manufacturing,Europe,2025-12-29,Open,15524.36
+L2409,LinkedIn Outreach,Logistics,India,2024-05-04,Converted,33498.22
+L2410,LinkedIn Outreach,Logistics,Europe,2024-09-25,Lost,3250.83
+L2411,Referral,Technology,India,2025-08-18,Lost,14721.41
+L2412,Partner Network,Energy,Europe,2024-02-02,Lost,12999.54
+L2413,Paid Ads,Technology,Latin America,2025-01-23,Lost,26736.2
+L2414,LinkedIn Outreach,Real Estate,Asia Pacific,2025-06-21,Open,31100.67
+L2415,Industry Conference,Retail,Europe,2025-08-03,Converted,26517.85
+L2416,Partner Network,Manufacturing,Latin America,2024-07-31,Lost,23459.05
+L2417,Webinar,Retail,Middle East,2025-02-21,Lost,34602.05
+L2418,Website Inquiry,Finance,India,2025-10-26,Open,32188.01
+L2419,LinkedIn Outreach,Real Estate,North America,2025-12-16,Converted,15318.56
+L2420,LinkedIn Outreach,Education,North America,2025-05-07,Lost,16268.65
+L2421,Industry Conference,Finance,India,2023-11-28,Open,31282.13
+L2422,Partner Network,Finance,Asia Pacific,2024-02-13,Lost,21417.9
+L2423,Referral,Healthcare,Europe,2023-10-11,Lost,22185.78
+L2424,Website Inquiry,Manufacturing,Asia Pacific,2024-05-27,Converted,23687.88
+L2425,Webinar,Technology,North America,2023-04-17,Converted,7366.9
+L2426,Partner Network,Energy,Latin America,2025-09-11,Lost,14940.82
+L2427,Paid Ads,Retail,India,2025-01-30,Converted,27896.05
+L2428,Partner Network,Finance,India,2023-07-30,Open,14872.03
+L2429,Website Inquiry,Retail,Asia Pacific,2025-11-22,Converted,19379.35
+L2430,Cold Email,Retail,Latin America,2023-09-13,Open,27805.78
+L2431,Industry Conference,Education,Asia Pacific,2024-08-06,Open,35558.63
+L2432,Referral,Manufacturing,Europe,2023-06-21,Open,37660.38
+L2433,Cold Email,Manufacturing,Middle East,2023-11-25,Open,38718.09
+L2434,Industry Conference,Media,Latin America,2024-07-12,Lost,20355.55
+L2435,Referral,Logistics,Middle East,2025-07-09,Lost,19257.53
+L2436,Partner Network,Manufacturing,Europe,2025-11-17,Lost,11160.42
+L2437,Cold Email,Retail,Middle East,2023-10-29,Open,43439.25
+L2438,Paid Ads,Technology,North America,2025-06-14,Lost,18828.82
+L2439,Referral,Retail,Middle East,2023-07-07,Open,42935.89
+L2440,LinkedIn Outreach,Technology,Europe,2024-03-30,Converted,25436.43
+L2441,Industry Conference,Media,Middle East,2025-07-12,Lost,36377.21
+L2442,LinkedIn Outreach,Technology,India,2024-12-16,Open,21081.69
+L2443,Industry Conference,Manufacturing,Asia Pacific,2023-02-24,Open,29196.13
+L2444,Partner Network,Education,North America,2025-04-29,Converted,36990.81
+L2445,Referral,Technology,India,2023-04-20,Lost,16749.18
+L2446,Cold Email,Retail,India,2025-03-22,Open,38819.96
+L2447,Cold Email,Energy,Europe,2025-10-25,Converted,12046.74
+L2448,Website Inquiry,Manufacturing,Asia Pacific,2025-02-04,Converted,49519.31
+L2449,Paid Ads,Energy,Asia Pacific,2024-04-27,Open,23736.09
+L2450,Webinar,Real Estate,Latin America,2025-03-01,Open,15071.29
+L2451,Industry Conference,Real Estate,North America,2023-06-17,Open,32705.58
+L2452,Industry Conference,Retail,Europe,2025-02-06,Converted,26038.04
+L2453,Website Inquiry,Real Estate,North America,2024-04-04,Open,7618.09
+L2454,Paid Ads,Logistics,Latin America,2023-02-27,Lost,17785.73
+L2455,Industry Conference,Media,Middle East,2024-10-14,Converted,12384.52
+L2456,Partner Network,Manufacturing,India,2023-07-22,Open,13014.71
+L2457,Webinar,Energy,North America,2024-11-17,Open,12753.91
+L2458,LinkedIn Outreach,Retail,India,2023-10-27,Lost,28507.13
+L2459,Partner Network,Logistics,Europe,2023-10-09,Open,33956.24
+L2460,Referral,Retail,Middle East,2023-03-20,Lost,14317.9
+L2461,LinkedIn Outreach,Logistics,Europe,2024-08-10,Open,6383.06
+L2462,LinkedIn Outreach,Real Estate,Middle East,2025-08-25,Lost,4400.85
+L2463,Paid Ads,Real Estate,Middle East,2023-10-12,Open,55258.84
+L2464,Webinar,Technology,India,2025-08-18,Converted,23866.82
+L2465,Industry Conference,Healthcare,Europe,2025-07-07,Lost,32825.97
+L2466,Partner Network,Retail,Europe,2023-01-11,Converted,19829.74
+L2467,Cold Email,Technology,North America,2023-06-12,Lost,5507.86
+L2468,Paid Ads,Manufacturing,Europe,2023-02-08,Converted,27102.46
+L2469,Website Inquiry,Technology,North America,2024-06-08,Converted,46934.28
+L2470,Website Inquiry,Finance,Asia Pacific,2024-03-17,Open,15533.81
+L2471,Referral,Real Estate,Asia Pacific,2023-11-03,Converted,5091.64
+L2472,Partner Network,Finance,Asia Pacific,2025-12-16,Converted,11122.93
+L2473,Partner Network,Retail,Latin America,2025-05-16,Lost,33618.57
+L2474,Website Inquiry,Energy,Europe,2023-08-16,Lost,25936.84
+L2475,Referral,Energy,Latin America,2024-08-13,Open,38899.93
+L2476,Webinar,Manufacturing,Europe,2024-05-01,Converted,22101.13
+L2477,Referral,Technology,North America,2024-09-08,Converted,30837.89
+L2478,Industry Conference,Energy,Latin America,2023-09-07,Converted,17506.94
+L2479,Paid Ads,Logistics,Latin America,2023-04-08,Open,11635.64
+L2480,Website Inquiry,Logistics,Latin America,2024-05-03,Converted,30880.74
+L2481,LinkedIn Outreach,Manufacturing,Middle East,2025-05-09,Lost,33892.22
+L2482,Industry Conference,Media,North America,2025-07-25,Open,15734.64
+L2483,Partner Network,Real Estate,Asia Pacific,2023-05-09,Lost,44844.46
+L2484,Cold Email,Technology,North America,2023-08-16,Lost,45461.52
+L2485,Paid Ads,Retail,Middle East,2025-10-20,Lost,12799.21
+L2486,Referral,Education,Europe,2023-02-03,Lost,13138.86
+L2487,Cold Email,Education,North America,2025-11-21,Open,13491.7
+L2488,Industry Conference,Education,Latin America,2024-05-10,Lost,20578.04
+L2489,Webinar,Energy,Asia Pacific,2023-10-22,Open,17960.35
+L2490,Referral,Media,Asia Pacific,2024-08-19,Lost,10156.08
+L2491,Partner Network,Media,Europe,2025-05-29,Lost,13713.29
+L2492,Cold Email,Technology,North America,2023-01-04,Lost,5586.28
+L2493,Website Inquiry,Technology,Middle East,2024-12-23,Lost,6268.11
+L2494,Referral,Media,Europe,2024-05-07,Open,8993.43
+L2495,Webinar,Manufacturing,North America,2025-05-03,Open,53740.55
+L2496,Referral,Technology,India,2024-01-19,Open,50511.99
+L2497,LinkedIn Outreach,Manufacturing,Asia Pacific,2023-06-25,Open,31780.27
+L2498,LinkedIn Outreach,Finance,Middle East,2025-12-08,Lost,15824.7
+L2499,Webinar,Logistics,Latin America,2025-01-08,Converted,8902.63

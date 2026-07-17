@@ -1,0 +1,423 @@
+client_id,client_name,industry,region,acquisition_date,lead_source,retention_flag
+C2000,"Rodriguez, Figueroa and Sanchez",Media,Europe,2023-03-13,Website Inquiry,One-time
+C2001,Doyle Ltd,Education,Asia Pacific,2024-08-21,Referral,One-time
+C2002,"Mcclain, Miller and Henderson",Retail,Europe,2023-07-12,Cold Email,One-time
+C2003,Davis and Sons,Retail,Europe,2023-08-03,Industry Conference,One-time
+C2004,"Guzman, Hoffman and Baldwin",Healthcare,North America,2024-04-24,Paid Ads,Repeat
+C2005,"Gardner, Robinson and Lawrence",Technology,Latin America,2024-08-13,LinkedIn Outreach,One-time
+C2006,Blake and Sons,Healthcare,Latin America,2025-02-06,LinkedIn Outreach,One-time
+C2007,"Henderson, Ramirez and Lewis",Logistics,Europe,2024-12-28,Website Inquiry,One-time
+C2008,Garcia-James,Manufacturing,Asia Pacific,2024-08-05,Referral,Repeat
+C2009,Abbott-Munoz,Technology,Latin America,2024-02-25,LinkedIn Outreach,One-time
+C2010,Blair PLC,Media,North America,2023-08-19,Paid Ads,One-time
+C2011,Dudley Group,Energy,India,2025-03-06,Industry Conference,Repeat
+C2012,Arnold Ltd,Real Estate,Europe,2024-08-09,Partner Network,One-time
+C2013,"Mcclure, Ward and Lee",Real Estate,Latin America,2025-08-01,Webinar,Repeat
+C2014,Williams and Sons,Healthcare,Middle East,2023-12-19,LinkedIn Outreach,One-time
+C2015,Galloway-Wyatt,Real Estate,Middle East,2026-01-19,Partner Network,One-time
+C2016,James Group,Logistics,Europe,2024-08-07,Referral,One-time
+C2017,"Flowers, Martin and Kelly",Real Estate,North America,2024-11-18,Website Inquiry,Repeat
+C2018,"Adams, Zuniga and Wong",Healthcare,Latin America,2023-05-03,Cold Email,Repeat
+C2019,"Reid, Ferguson and Sanchez",Healthcare,India,2024-11-03,Webinar,Repeat
+C2020,Gray-Mayo,Real Estate,India,2024-07-28,Referral,Repeat
+C2021,"Watts, Robinson and Nguyen",Technology,Asia Pacific,2023-06-26,Referral,Repeat
+C2022,Perez Inc,Logistics,Asia Pacific,2025-12-01,LinkedIn Outreach,One-time
+C2023,Morales-Jones,Retail,Middle East,2024-06-27,Industry Conference,Repeat
+C2024,"Walter, Edwards and Rios",Retail,India,2025-07-03,Website Inquiry,One-time
+C2025,Wilkerson-Day,Technology,Middle East,2023-11-24,Referral,One-time
+C2026,Baker and Sons,Technology,North America,2025-11-13,Partner Network,One-time
+C2027,"Hoffman, Baker and Richards",Retail,Middle East,2025-09-01,Referral,One-time
+C2028,"Ross, Robinson and Bright",Real Estate,Middle East,2023-01-30,Partner Network,One-time
+C2029,"Snyder, Campos and Callahan",Energy,North America,2024-09-25,Cold Email,One-time
+C2030,Burton Ltd,Technology,Europe,2025-06-23,LinkedIn Outreach,Repeat
+C2031,Carlson-Cruz,Healthcare,Europe,2025-08-13,Industry Conference,One-time
+C2032,"Ferrell, Rice and Maddox",Media,India,2023-01-28,Paid Ads,One-time
+C2033,Frazier Inc,Finance,Latin America,2025-11-21,Cold Email,One-time
+C2034,"Dyer, Potter and Mack",Logistics,Latin America,2025-11-12,Website Inquiry,One-time
+C2035,Rodriguez-Graham,Finance,Asia Pacific,2023-08-17,Referral,One-time
+C2036,Smith-Bowen,Real Estate,Latin America,2025-02-16,LinkedIn Outreach,One-time
+C2037,"Baker, Mason and White",Manufacturing,North America,2023-12-21,Cold Email,One-time
+C2038,Harrell LLC,Healthcare,Latin America,2025-01-29,Paid Ads,One-time
+C2039,"Romero, Gonzalez and Brooks",Education,Middle East,2023-07-20,Paid Ads,One-time
+C2040,Ryan PLC,Media,India,2023-07-16,Cold Email,Repeat
+C2041,George Group,Healthcare,Europe,2025-06-17,Referral,Repeat
+C2042,Rodriguez LLC,Finance,Middle East,2025-04-11,Referral,One-time
+C2043,Allen-Allen,Manufacturing,Europe,2025-12-21,LinkedIn Outreach,One-time
+C2044,"Arroyo, Miller and Tucker",Media,Middle East,2023-10-17,Website Inquiry,Repeat
+C2045,Spence PLC,Real Estate,Europe,2024-05-23,Webinar,Repeat
+C2046,Anderson Group,Finance,Asia Pacific,2025-10-17,Referral,One-time
+C2047,"Martin, Rose and Obrien",Retail,Asia Pacific,2024-06-22,Industry Conference,One-time
+C2048,Hickman Ltd,Real Estate,North America,2025-09-12,Webinar,Repeat
+C2049,"Harris, Collins and Carney",Technology,India,2023-08-13,Paid Ads,One-time
+C2050,"Brooks, Lam and Hayes",Technology,India,2025-05-10,Cold Email,One-time
+C2051,Walker LLC,Education,Asia Pacific,2025-09-09,Website Inquiry,One-time
+C2052,Chapman and Sons,Education,India,2025-05-08,Referral,One-time
+C2053,"Robinson, Jones and Welch",Healthcare,Asia Pacific,2025-01-08,Referral,One-time
+C2054,Jones Inc,Real Estate,Asia Pacific,2023-09-22,Paid Ads,Repeat
+C2055,Jones-Young,Technology,Asia Pacific,2024-07-01,Cold Email,One-time
+C2056,"Washington, Ryan and Cummings",Healthcare,Asia Pacific,2023-11-22,Cold Email,Repeat
+C2057,"Johnston, Sanchez and Kennedy",Logistics,India,2025-05-21,Industry Conference,One-time
+C2058,Lee-Davis,Technology,Asia Pacific,2025-10-05,LinkedIn Outreach,Repeat
+C2059,Gomez-Jenkins,Education,Latin America,2025-03-22,Cold Email,One-time
+C2060,"Brown, Valdez and Lucas",Real Estate,North America,2025-09-01,Partner Network,Repeat
+C2061,Powell LLC,Healthcare,North America,2025-06-22,LinkedIn Outreach,One-time
+C2062,Wright and Sons,Retail,Asia Pacific,2024-04-22,Webinar,Repeat
+C2063,"West, Henderson and Ramirez",Energy,Middle East,2023-05-24,Webinar,One-time
+C2064,Baxter Inc,Real Estate,North America,2025-10-02,Partner Network,One-time
+C2065,Morton-Chase,Logistics,North America,2025-12-05,Partner Network,One-time
+C2066,Williams PLC,Real Estate,Latin America,2023-05-18,Website Inquiry,One-time
+C2067,Novak and Sons,Energy,North America,2023-07-12,LinkedIn Outreach,Repeat
+C2068,Russell Group,Media,Middle East,2024-02-10,Partner Network,One-time
+C2069,Hancock Inc,Logistics,North America,2023-05-27,Referral,One-time
+C2070,Gray Group,Manufacturing,India,2025-05-11,Referral,One-time
+C2071,House-Glover,Real Estate,Latin America,2023-07-24,Paid Ads,One-time
+C2072,Henderson-Bernard,Media,Europe,2024-03-28,Webinar,One-time
+C2073,"Stanley, Tucker and Lee",Retail,North America,2024-07-13,Referral,One-time
+C2074,Novak PLC,Logistics,Middle East,2025-04-06,LinkedIn Outreach,One-time
+C2075,"Daniels, Adkins and Brown",Real Estate,Middle East,2023-06-26,Website Inquiry,One-time
+C2076,"Woods, Calhoun and Schmidt",Logistics,North America,2023-02-17,Partner Network,One-time
+C2077,Yu Inc,Finance,Middle East,2025-08-11,Webinar,One-time
+C2078,Jones Inc,Logistics,Latin America,2023-08-10,Paid Ads,Repeat
+C2079,"Hensley, Powell and David",Technology,Asia Pacific,2025-12-03,Industry Conference,Repeat
+C2080,"Sanchez, Wheeler and Harvey",Logistics,Latin America,2024-12-27,Webinar,Repeat
+C2081,Sandoval-Cunningham,Manufacturing,India,2023-06-04,Referral,Repeat
+C2082,Donovan-Harris,Finance,Middle East,2024-07-07,Cold Email,One-time
+C2083,"Edwards, Baker and Anderson",Real Estate,Asia Pacific,2024-08-04,Industry Conference,One-time
+C2084,"Evans, Stewart and Walton",Logistics,India,2024-06-10,LinkedIn Outreach,Repeat
+C2085,Smith PLC,Technology,Middle East,2023-04-28,Partner Network,One-time
+C2086,"Ferrell, Jones and Lewis",Energy,Asia Pacific,2024-07-31,Referral,One-time
+C2087,Anderson-Bailey,Retail,Europe,2024-07-08,Referral,One-time
+C2088,Suarez LLC,Retail,Middle East,2023-12-29,Referral,One-time
+C2089,Moore-Bass,Healthcare,India,2025-06-05,Industry Conference,One-time
+C2090,"Turner, Riggs and Roman",Finance,Latin America,2023-10-01,Cold Email,One-time
+C2091,"Smith, Montoya and Evans",Logistics,Asia Pacific,2024-03-23,Industry Conference,Repeat
+C2092,"Garcia, Humphrey and Baker",Logistics,Latin America,2023-12-08,Referral,Repeat
+C2093,Newton and Sons,Energy,Latin America,2025-09-22,Partner Network,Repeat
+C2094,Campbell-Clark,Retail,Europe,2024-05-10,Webinar,Repeat
+C2095,Harris-Walters,Healthcare,Middle East,2023-06-19,Paid Ads,One-time
+C2096,Wagner-King,Retail,Asia Pacific,2025-01-08,Referral,One-time
+C2097,Davis Group,Education,Asia Pacific,2025-11-15,Referral,One-time
+C2098,Williams-Cook,Media,India,2023-08-27,Cold Email,One-time
+C2099,Walsh LLC,Manufacturing,India,2025-01-17,LinkedIn Outreach,Repeat
+C2100,Figueroa PLC,Healthcare,Middle East,2025-03-06,Partner Network,One-time
+C2101,"Patterson, Smith and Jones",Technology,India,2024-02-03,Referral,One-time
+C2102,"Mckee, Gardner and Davenport",Manufacturing,Latin America,2024-06-12,Website Inquiry,Repeat
+C2103,"Tran, Jordan and Williams",Retail,North America,2023-01-27,Partner Network,Repeat
+C2104,Nolan-Flynn,Retail,Middle East,2025-12-06,Paid Ads,One-time
+C2105,Nolan and Sons,Technology,North America,2024-03-20,Referral,One-time
+C2106,"Wright, Garcia and Deleon",Manufacturing,Europe,2023-06-14,LinkedIn Outreach,One-time
+C2107,Dickson-Brady,Real Estate,North America,2024-10-22,Partner Network,One-time
+C2108,Hancock and Sons,Healthcare,Latin America,2023-10-15,Industry Conference,One-time
+C2109,Johnson-Doyle,Media,North America,2025-12-05,Website Inquiry,Repeat
+C2110,Patton-Jenkins,Healthcare,India,2024-10-09,Partner Network,One-time
+C2111,"Shields, Cochran and Adams",Media,Latin America,2024-11-06,Referral,One-time
+C2112,"Rodriguez, Brennan and Garrison",Energy,Asia Pacific,2024-10-07,Referral,One-time
+C2113,Gonzalez Group,Real Estate,Europe,2024-03-10,LinkedIn Outreach,One-time
+C2114,Torres-Pope,Logistics,Asia Pacific,2024-01-21,LinkedIn Outreach,One-time
+C2115,Walker Ltd,Finance,Europe,2023-01-27,Webinar,One-time
+C2116,Ross LLC,Retail,North America,2024-10-27,Paid Ads,One-time
+C2117,Rasmussen LLC,Finance,Middle East,2025-07-28,Website Inquiry,One-time
+C2118,May-Ross,Logistics,North America,2024-04-07,Industry Conference,One-time
+C2119,"Rivera, Johnson and Wiley",Retail,India,2025-12-16,Referral,Repeat
+C2120,White-Estes,Education,North America,2024-12-19,Website Inquiry,One-time
+C2121,Johnson-Carlson,Technology,Asia Pacific,2024-05-10,Cold Email,One-time
+C2122,Chandler-Edwards,Real Estate,Europe,2025-09-30,Webinar,One-time
+C2123,"Joyce, Wilson and Lam",Healthcare,Middle East,2024-02-29,LinkedIn Outreach,Repeat
+C2124,Scott Ltd,Logistics,North America,2025-04-23,Partner Network,One-time
+C2125,Smith-Frost,Healthcare,India,2024-05-19,Cold Email,One-time
+C2126,"Mcdaniel, Bentley and Mclaughlin",Finance,India,2023-12-10,Website Inquiry,One-time
+C2127,Diaz Inc,Technology,Latin America,2023-01-29,Referral,One-time
+C2128,"Mccall, Hanson and Alvarado",Technology,Latin America,2024-04-18,Referral,Repeat
+C2129,Cortez LLC,Education,Europe,2025-08-22,Partner Network,One-time
+C2130,"Parker, Ortiz and Powell",Logistics,North America,2025-07-16,Webinar,One-time
+C2131,Spencer-Lee,Technology,North America,2025-06-17,Cold Email,One-time
+C2132,"Bentley, Byrd and Orr",Real Estate,Europe,2025-10-04,Website Inquiry,Repeat
+C2133,"Carroll, Sullivan and Bass",Manufacturing,North America,2024-07-27,Referral,Repeat
+C2134,Mitchell-Jordan,Energy,North America,2024-08-16,Webinar,One-time
+C2135,"Lawson, Morris and Ramos",Education,India,2025-10-05,Cold Email,One-time
+C2136,"Lewis, Kennedy and Santana",Technology,Middle East,2024-07-26,Paid Ads,One-time
+C2137,"Jackson, Miller and Robertson",Education,India,2024-08-28,Webinar,Repeat
+C2138,"Harvey, Davis and Crane",Energy,North America,2023-12-05,Referral,One-time
+C2139,Chambers and Sons,Technology,North America,2023-11-18,Website Inquiry,One-time
+C2140,Hernandez Inc,Healthcare,Latin America,2024-03-27,Partner Network,Repeat
+C2141,Riggs PLC,Retail,India,2025-06-23,Referral,One-time
+C2142,Gibson Ltd,Finance,Middle East,2025-03-26,LinkedIn Outreach,One-time
+C2143,"Lee, Horton and Snyder",Retail,North America,2023-02-16,LinkedIn Outreach,One-time
+C2144,Hernandez Ltd,Retail,Latin America,2025-04-08,Website Inquiry,Repeat
+C2145,Stafford Inc,Technology,Middle East,2025-06-10,Partner Network,One-time
+C2146,Robinson-Brock,Technology,India,2024-04-19,Referral,Repeat
+C2147,"Holmes, Williams and Wright",Energy,India,2025-10-08,Website Inquiry,Repeat
+C2148,Bryant Group,Manufacturing,Asia Pacific,2025-07-08,Webinar,Repeat
+C2149,"Schmidt, Hansen and Stewart",Logistics,India,2025-10-30,Referral,One-time
+C2150,Salazar-Ball,Education,Middle East,2025-05-13,Webinar,Repeat
+C2151,"Simmons, Meadows and Griffin",Education,North America,2024-01-13,Referral,One-time
+C2152,Manning Group,Manufacturing,India,2023-04-02,Paid Ads,Repeat
+C2153,Green-Wright,Retail,Europe,2025-03-26,Referral,Repeat
+C2154,"Ramirez, Strickland and Washington",Healthcare,Middle East,2023-03-17,Website Inquiry,One-time
+C2155,Hill Inc,Logistics,Asia Pacific,2024-01-29,Industry Conference,Repeat
+C2156,"Mitchell, Nelson and Flores",Energy,Europe,2023-05-19,Referral,One-time
+C2157,"Miller, Hernandez and Reyes",Healthcare,Asia Pacific,2024-07-28,Cold Email,Repeat
+C2158,Mccarthy Inc,Logistics,Latin America,2025-03-23,Website Inquiry,Repeat
+C2159,Russell-Daniels,Education,India,2024-04-02,Industry Conference,Repeat
+C2160,Brown-Wall,Retail,Asia Pacific,2025-07-26,LinkedIn Outreach,One-time
+C2161,Stein-Silva,Education,Latin America,2024-11-24,Referral,Repeat
+C2162,"Smith, Gilmore and Johnston",Finance,Latin America,2025-06-04,Webinar,One-time
+C2163,Smith-Bell,Energy,Asia Pacific,2023-03-29,Referral,One-time
+C2164,Castaneda-Ashley,Education,Middle East,2024-06-23,Website Inquiry,One-time
+C2165,Medina-Navarro,Media,North America,2023-12-12,Webinar,One-time
+C2166,"Hurst, Freeman and Nelson",Real Estate,Europe,2023-09-15,Industry Conference,One-time
+C2167,Johnson-Rogers,Healthcare,Europe,2023-04-07,Referral,One-time
+C2168,"Yates, Ramsey and Pittman",Manufacturing,Latin America,2025-04-02,Cold Email,Repeat
+C2169,Hooper PLC,Logistics,India,2024-06-24,Webinar,Repeat
+C2170,Meadows PLC,Energy,Latin America,2023-08-09,Webinar,Repeat
+C2171,"Alvarado, Miller and Patterson",Manufacturing,North America,2023-10-03,Website Inquiry,Repeat
+C2172,White-Green,Real Estate,Asia Pacific,2025-06-20,Referral,Repeat
+C2173,Lewis-Murphy,Energy,Latin America,2025-06-28,LinkedIn Outreach,One-time
+C2174,Ramirez-Bean,Real Estate,Asia Pacific,2023-03-09,LinkedIn Outreach,One-time
+C2175,King-Miller,Media,Latin America,2024-02-21,Industry Conference,One-time
+C2176,Curry Inc,Energy,Middle East,2025-11-02,Referral,Repeat
+C2177,Walker-Jones,Logistics,Asia Pacific,2024-07-03,Referral,Repeat
+C2178,"Williams, Johnson and Wright",Education,Europe,2024-12-09,Webinar,One-time
+C2179,Howell and Sons,Logistics,North America,2025-05-02,Referral,One-time
+C2180,Wells Inc,Healthcare,Middle East,2025-10-13,Referral,One-time
+C2181,"Gould, Marshall and Scott",Logistics,Europe,2024-12-09,Webinar,One-time
+C2182,Jackson-Lawson,Energy,Europe,2024-07-26,Website Inquiry,One-time
+C2183,"Higgins, Strickland and Martin",Manufacturing,North America,2024-02-17,Webinar,One-time
+C2184,Rodriguez-Johnson,Energy,Europe,2026-01-16,Industry Conference,Repeat
+C2185,Johnston-Odonnell,Retail,India,2026-02-04,Referral,One-time
+C2186,Sanders-Espinoza,Logistics,Asia Pacific,2023-05-16,Webinar,One-time
+C2187,Vargas Ltd,Logistics,North America,2025-11-11,Industry Conference,Repeat
+C2188,Garcia LLC,Real Estate,India,2023-08-10,Cold Email,One-time
+C2189,"Burke, Martinez and Riggs",Education,Latin America,2023-03-03,LinkedIn Outreach,One-time
+C2190,Reed Group,Technology,Middle East,2025-06-28,Industry Conference,One-time
+C2191,"Wood, Hunter and Peterson",Energy,Latin America,2024-07-14,Partner Network,Repeat
+C2192,Short-Garcia,Retail,India,2025-03-23,Webinar,One-time
+C2193,Reid-Poole,Logistics,Middle East,2025-07-23,Webinar,One-time
+C2194,"Hernandez, Thompson and Boyd",Media,India,2024-10-13,Partner Network,One-time
+C2195,"Nelson, Morton and Medina",Technology,Europe,2024-07-05,LinkedIn Outreach,Repeat
+C2196,Marshall-Petersen,Retail,North America,2023-07-14,Webinar,One-time
+C2197,"Adams, Christian and Rivas",Media,Asia Pacific,2024-01-01,LinkedIn Outreach,One-time
+C2198,Ramirez Group,Technology,Latin America,2024-01-18,Referral,Repeat
+C2199,Christensen PLC,Manufacturing,Latin America,2023-07-15,Industry Conference,Repeat
+C2200,"Barnett, Rogers and Snyder",Media,India,2025-04-30,LinkedIn Outreach,One-time
+C2201,White-Lewis,Technology,Asia Pacific,2025-09-09,Website Inquiry,One-time
+C2202,Peterson-Beard,Education,North America,2023-03-23,Cold Email,Repeat
+C2203,"Beard, Peters and Black",Healthcare,North America,2025-08-23,Referral,One-time
+C2204,Miller Ltd,Logistics,Europe,2024-02-20,Cold Email,One-time
+C2205,Freeman-Chang,Media,Asia Pacific,2023-09-21,Referral,Repeat
+C2206,"Alvarez, Joseph and West",Finance,North America,2023-07-03,Cold Email,One-time
+C2207,Davis and Sons,Media,Latin America,2024-10-07,Cold Email,Repeat
+C2208,Holt-Torres,Real Estate,Europe,2023-10-13,Cold Email,One-time
+C2209,"Wood, Tran and Cooper",Technology,India,2025-05-16,Webinar,One-time
+C2210,"Pierce, Bell and Chavez",Finance,North America,2025-07-07,Cold Email,One-time
+C2211,King-Martinez,Finance,India,2025-07-16,LinkedIn Outreach,One-time
+C2212,Stewart Ltd,Technology,Europe,2024-11-08,Website Inquiry,Repeat
+C2213,"Tapia, Vaughn and Lee",Finance,Asia Pacific,2024-05-27,Website Inquiry,One-time
+C2214,"Washington, Hardy and Bray",Energy,Europe,2023-04-27,Cold Email,One-time
+C2215,"Carlson, Hooper and Wall",Healthcare,Europe,2024-01-11,Industry Conference,One-time
+C2216,Perez-White,Energy,Asia Pacific,2026-01-05,Cold Email,One-time
+C2217,Erickson and Sons,Real Estate,Europe,2024-09-01,Website Inquiry,One-time
+C2218,Williams-Brown,Finance,Europe,2025-11-07,Paid Ads,Repeat
+C2219,Terry-Martinez,Healthcare,Latin America,2025-01-11,Cold Email,Repeat
+C2220,Garcia-Smith,Technology,North America,2025-04-22,Industry Conference,Repeat
+C2221,Harrison-Alexander,Education,Latin America,2025-11-20,LinkedIn Outreach,One-time
+C2222,Sheppard LLC,Retail,Europe,2025-08-11,Referral,Repeat
+C2223,Wilson-Jones,Logistics,Latin America,2025-04-16,Referral,Repeat
+C2224,Jones-Soto,Manufacturing,North America,2025-12-12,LinkedIn Outreach,One-time
+C2225,Hernandez PLC,Manufacturing,North America,2025-05-18,LinkedIn Outreach,Repeat
+C2226,Miller-Wright,Media,Latin America,2025-07-30,Website Inquiry,One-time
+C2227,"Duran, Obrien and Gibbs",Finance,Latin America,2023-05-11,Referral,Repeat
+C2228,Rowe Group,Media,India,2024-03-06,Industry Conference,Repeat
+C2229,Kerr-Evans,Energy,Middle East,2024-09-22,Cold Email,One-time
+C2230,"Branch, Torres and Oliver",Finance,Latin America,2025-07-12,Webinar,Repeat
+C2231,"Choi, Garcia and Farmer",Real Estate,Asia Pacific,2023-09-23,Industry Conference,One-time
+C2232,"Clark, Guerrero and Moore",Retail,North America,2023-03-22,Paid Ads,One-time
+C2233,Arnold and Sons,Education,Europe,2023-07-23,Webinar,Repeat
+C2234,Ortiz Ltd,Technology,Latin America,2023-12-10,Paid Ads,Repeat
+C2235,"Harrison, Johnson and Roberts",Education,Asia Pacific,2025-11-26,Industry Conference,One-time
+C2236,Warner-Gibson,Energy,Middle East,2025-03-08,Website Inquiry,Repeat
+C2237,"Hall, Baker and Moody",Logistics,North America,2025-01-07,Website Inquiry,Repeat
+C2238,"Guerrero, Peck and Coleman",Energy,Middle East,2024-08-25,Website Inquiry,One-time
+C2239,"Walker, Hernandez and Baker",Logistics,Europe,2025-08-04,Webinar,One-time
+C2240,Jones and Sons,Retail,North America,2025-01-10,Webinar,One-time
+C2241,Larson-Holloway,Real Estate,Middle East,2025-03-06,Referral,One-time
+C2242,Gonzales-Harrison,Real Estate,Latin America,2023-12-08,LinkedIn Outreach,One-time
+C2243,Lyons-Bender,Retail,Asia Pacific,2025-11-24,Partner Network,Repeat
+C2244,"Fernandez, Kim and George",Energy,Europe,2025-09-03,LinkedIn Outreach,One-time
+C2245,Navarro-Munoz,Energy,North America,2026-01-15,Website Inquiry,One-time
+C2246,Davis Ltd,Technology,Europe,2025-03-14,Referral,Repeat
+C2247,"Matthews, Smith and Hubbard",Real Estate,India,2024-10-22,Website Inquiry,One-time
+C2248,Johnston-Hines,Real Estate,Middle East,2024-08-18,Referral,Repeat
+C2249,Ruiz Ltd,Retail,North America,2024-10-07,Industry Conference,Repeat
+C2250,Moon-White,Media,Latin America,2023-04-03,Website Inquiry,One-time
+C2251,"Graham, Olsen and Costa",Finance,Asia Pacific,2025-05-20,Referral,One-time
+C2252,Bailey-Cook,Technology,Europe,2024-01-26,Referral,Repeat
+C2253,"Garcia, Martin and Jenkins",Healthcare,Asia Pacific,2024-02-02,Referral,Repeat
+C2254,Roberts-Landry,Real Estate,North America,2025-03-11,Partner Network,One-time
+C2255,"Johnson, Miller and King",Education,India,2024-05-24,Website Inquiry,One-time
+C2256,Cordova Group,Manufacturing,Middle East,2023-01-29,Webinar,One-time
+C2257,"Bryan, Smith and Booth",Technology,India,2025-09-22,Paid Ads,One-time
+C2258,Gutierrez-Lopez,Education,Europe,2024-12-23,LinkedIn Outreach,Repeat
+C2259,Dean-Jimenez,Finance,Latin America,2024-02-27,Webinar,Repeat
+C2260,Wolf-Harris,Education,Latin America,2024-06-04,Referral,One-time
+C2261,"Anderson, Roberts and Gilmore",Retail,Asia Pacific,2025-03-27,Referral,One-time
+C2262,Martinez-Dudley,Energy,Europe,2025-04-07,LinkedIn Outreach,Repeat
+C2263,"Lloyd, Mckinney and Collins",Energy,North America,2024-05-04,Website Inquiry,Repeat
+C2264,Tran Inc,Finance,North America,2023-10-26,Paid Ads,One-time
+C2265,Gay Inc,Energy,India,2023-08-10,Webinar,One-time
+C2266,Valentine-Holland,Real Estate,North America,2025-11-30,Webinar,One-time
+C2267,Jimenez Ltd,Healthcare,Latin America,2024-06-29,Website Inquiry,Repeat
+C2268,Hicks-Hill,Logistics,Europe,2025-09-06,Website Inquiry,One-time
+C2269,Baird-Sanchez,Technology,India,2023-07-16,LinkedIn Outreach,One-time
+C2270,"Thomas, Lee and Greene",Real Estate,Middle East,2025-03-29,Cold Email,One-time
+C2271,"Suarez, Shields and Hill",Real Estate,India,2024-07-24,Paid Ads,One-time
+C2272,Morgan-French,Technology,Latin America,2024-07-09,Cold Email,One-time
+C2273,Hoover-Campbell,Retail,North America,2025-02-27,Paid Ads,One-time
+C2274,Monroe-Carpenter,Energy,India,2025-02-07,LinkedIn Outreach,One-time
+C2275,"Burns, Hernandez and Ryan",Technology,Asia Pacific,2025-09-26,Website Inquiry,One-time
+C2276,Cook-Hines,Finance,North America,2023-06-17,Webinar,One-time
+C2277,Gibson-Morris,Technology,India,2025-09-08,Website Inquiry,One-time
+C2278,Pollard and Sons,Technology,India,2023-10-01,Paid Ads,One-time
+C2279,"Reyes, Chase and Jenkins",Energy,Middle East,2023-04-23,Industry Conference,One-time
+C2280,Garner-Thornton,Technology,Europe,2023-08-31,LinkedIn Outreach,One-time
+C2281,Hughes-Alvarado,Real Estate,Latin America,2024-05-08,Website Inquiry,One-time
+C2282,"Pollard, Simpson and Johnson",Finance,Middle East,2023-10-17,Partner Network,One-time
+C2283,"Sanford, Rivera and Garcia",Media,Europe,2025-08-05,LinkedIn Outreach,One-time
+C2284,Garcia-Lozano,Healthcare,India,2025-03-07,Paid Ads,One-time
+C2285,Bowen Group,Education,Europe,2023-12-10,Paid Ads,One-time
+C2286,"Booker, Jones and Harrington",Finance,North America,2024-04-14,Referral,Repeat
+C2287,Morgan-Schwartz,Retail,Europe,2025-01-28,Partner Network,One-time
+C2288,"Miller, Murphy and Craig",Retail,Middle East,2025-01-10,Referral,Repeat
+C2289,"James, Stewart and Higgins",Retail,Latin America,2024-02-10,Website Inquiry,Repeat
+C2290,Brennan-Johnson,Energy,India,2025-07-28,LinkedIn Outreach,One-time
+C2291,Young Ltd,Finance,Latin America,2024-04-03,Partner Network,Repeat
+C2292,Bright-Francis,Logistics,North America,2023-03-03,Paid Ads,Repeat
+C2293,Good-Hodges,Healthcare,North America,2023-05-18,Referral,Repeat
+C2294,"Brennan, Wallace and Benson",Retail,Europe,2024-06-15,Cold Email,Repeat
+C2295,Williams Inc,Education,Middle East,2024-03-12,Partner Network,One-time
+C2296,Howard-Jordan,Manufacturing,Latin America,2024-04-03,Industry Conference,One-time
+C2297,Schmidt PLC,Energy,Middle East,2024-06-03,Referral,One-time
+C2298,"Sparks, Jackson and Miller",Healthcare,Asia Pacific,2023-02-05,LinkedIn Outreach,One-time
+C2299,Harvey-Allen,Logistics,Asia Pacific,2023-02-06,LinkedIn Outreach,Repeat
+C2300,"Thomas, Murray and King",Media,Asia Pacific,2024-02-05,Industry Conference,Repeat
+C2301,Estrada-Nolan,Retail,Europe,2024-07-15,Referral,One-time
+C2302,Santana-Byrd,Healthcare,Latin America,2025-05-22,Website Inquiry,One-time
+C2303,Jones LLC,Healthcare,North America,2026-01-26,Cold Email,One-time
+C2304,"Evans, Hayden and Vaughn",Healthcare,North America,2025-08-11,LinkedIn Outreach,One-time
+C2305,Bruce-Gonzalez,Education,Latin America,2025-12-08,Webinar,One-time
+C2306,Castaneda-Rodriguez,Healthcare,Europe,2025-08-25,LinkedIn Outreach,One-time
+C2307,Armstrong-Andrews,Media,India,2025-10-13,Referral,One-time
+C2308,"Phillips, Spence and Barrett",Education,North America,2025-04-18,Partner Network,Repeat
+C2309,Smith-Grimes,Real Estate,Latin America,2025-06-09,LinkedIn Outreach,Repeat
+C2310,"Beltran, Lozano and Mcgee",Manufacturing,Middle East,2023-09-02,Referral,One-time
+C2311,Parsons-Hall,Retail,Middle East,2023-06-29,LinkedIn Outreach,One-time
+C2312,Robinson-Lee,Manufacturing,Asia Pacific,2023-12-05,Webinar,One-time
+C2313,Byrd-Le,Energy,Middle East,2024-10-06,LinkedIn Outreach,One-time
+C2314,"Becker, Taylor and Davis",Technology,Latin America,2025-06-29,Partner Network,Repeat
+C2315,"Lucas, Parker and Alexander",Finance,India,2023-08-12,Webinar,One-time
+C2316,"Diaz, Anderson and Browning",Manufacturing,Middle East,2023-10-04,Website Inquiry,One-time
+C2317,Burgess-Thompson,Technology,Latin America,2024-04-12,Webinar,Repeat
+C2318,Buchanan LLC,Healthcare,India,2025-04-14,Industry Conference,One-time
+C2319,"Shaw, Nelson and Martin",Retail,India,2024-06-16,Paid Ads,Repeat
+C2320,Coffey-Phillips,Media,India,2023-06-16,LinkedIn Outreach,Repeat
+C2321,Brock-Mcdonald,Real Estate,India,2023-08-13,Website Inquiry,One-time
+C2322,Taylor and Sons,Media,India,2025-02-18,Paid Ads,One-time
+C2323,"Ramsey, Whitney and Coffey",Logistics,Asia Pacific,2023-05-20,Website Inquiry,Repeat
+C2324,"Diaz, Gibbs and Smith",Media,India,2024-12-16,Website Inquiry,Repeat
+C2325,"Martinez, Richardson and Curry",Retail,North America,2025-06-03,Website Inquiry,One-time
+C2326,Richards-Carson,Retail,North America,2024-09-19,Website Inquiry,Repeat
+C2327,Rodriguez-Hall,Education,Latin America,2024-12-31,Webinar,One-time
+C2328,Harvey PLC,Technology,Europe,2023-09-12,LinkedIn Outreach,One-time
+C2329,Herman-Walker,Logistics,Asia Pacific,2024-04-24,Website Inquiry,Repeat
+C2330,Reid Group,Media,Europe,2024-04-16,Industry Conference,One-time
+C2331,"Turner, Ortiz and Taylor",Healthcare,Latin America,2024-12-30,LinkedIn Outreach,One-time
+C2332,Torres Group,Technology,Middle East,2025-03-07,Referral,One-time
+C2333,Davis PLC,Education,Europe,2023-04-01,Website Inquiry,One-time
+C2334,Price LLC,Manufacturing,Asia Pacific,2024-11-01,Website Inquiry,Repeat
+C2335,"Avery, Horton and Fernandez",Technology,Middle East,2025-01-07,Referral,One-time
+C2336,"Newton, Moore and Perry",Real Estate,Europe,2024-02-16,LinkedIn Outreach,One-time
+C2337,Bass PLC,Logistics,Europe,2023-07-01,Website Inquiry,Repeat
+C2338,Crosby-Ramirez,Finance,Latin America,2023-03-30,Referral,One-time
+C2339,"Wood, Ramos and Sampson",Education,Europe,2024-10-27,Cold Email,One-time
+C2340,Garcia-Jennings,Logistics,Latin America,2024-12-09,Industry Conference,One-time
+C2341,"Winters, Newman and Brown",Real Estate,India,2023-07-19,LinkedIn Outreach,Repeat
+C2342,Lopez-Martinez,Logistics,Asia Pacific,2023-04-27,Partner Network,One-time
+C2343,Davis-Lewis,Education,North America,2023-12-24,Cold Email,Repeat
+C2344,"Harper, Smith and Buchanan",Real Estate,Asia Pacific,2025-06-04,Partner Network,One-time
+C2345,Zhang PLC,Manufacturing,Europe,2024-08-14,LinkedIn Outreach,One-time
+C2346,Jones PLC,Manufacturing,India,2024-12-31,Website Inquiry,One-time
+C2347,Willis and Sons,Retail,India,2023-05-11,Webinar,Repeat
+C2348,Schroeder-Kramer,Technology,Middle East,2023-05-13,Website Inquiry,One-time
+C2349,"Smith, Garrison and Thomas",Manufacturing,North America,2023-11-11,LinkedIn Outreach,Repeat
+C2350,Fernandez and Sons,Logistics,Latin America,2024-09-11,Partner Network,Repeat
+C2351,Guerrero Inc,Media,Middle East,2024-01-23,Paid Ads,One-time
+C2352,Smith and Sons,Media,Latin America,2025-03-27,Paid Ads,One-time
+C2353,"Morris, Thompson and Williams",Healthcare,Latin America,2024-04-27,Website Inquiry,Repeat
+C2354,"Fisher, Wilson and Brown",Healthcare,North America,2025-12-02,LinkedIn Outreach,Repeat
+C2355,Strickland-Palmer,Education,Asia Pacific,2025-02-05,Referral,One-time
+C2356,Hayes and Sons,Manufacturing,Europe,2023-06-05,Referral,One-time
+C2357,"Williams, Logan and Camacho",Logistics,Latin America,2025-05-01,Industry Conference,Repeat
+C2358,"Turner, Schneider and Johnson",Manufacturing,Latin America,2025-08-25,Partner Network,One-time
+C2359,Boone-Simmons,Real Estate,North America,2024-10-12,Website Inquiry,One-time
+C2360,Henry Group,Education,Europe,2025-02-07,Referral,One-time
+C2361,Lam LLC,Energy,North America,2024-10-16,LinkedIn Outreach,One-time
+C2362,"Hernandez, Martinez and Weber",Finance,Middle East,2024-12-31,Partner Network,Repeat
+C2363,"Kelley, Nguyen and Vang",Real Estate,Europe,2025-11-24,Referral,One-time
+C2364,"Phillips, Wagner and Jordan",Retail,India,2025-11-06,Website Inquiry,One-time
+C2365,"Wilson, Pena and Rich",Technology,Europe,2023-06-18,Webinar,One-time
+C2366,"Le, Lewis and Hayes",Real Estate,North America,2024-08-10,Paid Ads,One-time
+C2367,Gutierrez Group,Energy,Europe,2025-01-03,Referral,One-time
+C2368,Perry-Davis,Energy,Europe,2023-07-13,Industry Conference,Repeat
+C2369,Edwards-Scott,Technology,Latin America,2025-08-29,Industry Conference,Repeat
+C2370,Mcdaniel Group,Education,Europe,2023-04-15,Referral,Repeat
+C2371,Davis Inc,Manufacturing,Middle East,2023-06-15,Referral,One-time
+C2372,Reynolds Ltd,Media,North America,2023-04-28,Industry Conference,One-time
+C2373,"Watson, Anderson and Brown",Energy,Europe,2024-02-09,LinkedIn Outreach,One-time
+C2374,"Hoffman, Santiago and Jenkins",Media,India,2025-10-28,Referral,Repeat
+C2375,"Pugh, Henderson and Moon",Healthcare,Europe,2023-07-26,LinkedIn Outreach,One-time
+C2376,Schmitt PLC,Finance,Europe,2025-12-02,Website Inquiry,One-time
+C2377,Bell-Lane,Education,India,2023-12-16,Webinar,One-time
+C2378,Moore Group,Manufacturing,Latin America,2025-02-21,Paid Ads,Repeat
+C2379,Boone LLC,Logistics,Middle East,2025-03-14,Cold Email,Repeat
+C2380,"Richardson, Farmer and Andrews",Education,Europe,2024-12-19,Cold Email,One-time
+C2381,Bruce-Villegas,Energy,Latin America,2024-12-03,Industry Conference,One-time
+C2382,"Austin, Day and Johnson",Technology,India,2023-07-24,Webinar,Repeat
+C2383,"Gallegos, Adams and White",Technology,India,2024-08-16,Cold Email,One-time
+C2384,"Farmer, Dorsey and Bell",Manufacturing,Asia Pacific,2024-07-02,LinkedIn Outreach,Repeat
+C2385,Kane PLC,Energy,North America,2023-10-30,Webinar,One-time
+C2386,"Morales, Thomas and Schultz",Manufacturing,Europe,2023-10-21,Website Inquiry,One-time
+C2387,Davis PLC,Retail,Middle East,2025-03-02,Partner Network,Repeat
+C2388,Bennett Group,Manufacturing,North America,2025-12-28,Webinar,One-time
+C2389,Moore-Collins,Energy,Asia Pacific,2025-06-01,Webinar,One-time
+C2390,Frank-Bradley,Technology,India,2023-03-14,Website Inquiry,Repeat
+C2391,Ware and Sons,Healthcare,Asia Pacific,2024-02-14,LinkedIn Outreach,One-time
+C2392,Webster Inc,Energy,India,2023-07-13,Cold Email,Repeat
+C2393,"Miller, Ramos and Coleman",Education,India,2023-08-14,Partner Network,Repeat
+C2394,"Ramos, Nelson and Fischer",Manufacturing,North America,2023-12-18,Webinar,Repeat
+C2395,Reed Inc,Education,Middle East,2024-05-22,Website Inquiry,Repeat
+C2396,Gregory-Watkins,Logistics,Europe,2025-08-16,Paid Ads,Repeat
+C2397,"Estrada, Williams and Foster",Finance,Latin America,2024-04-29,LinkedIn Outreach,Repeat
+C2398,"Brown, Harris and Dougherty",Logistics,India,2024-06-06,LinkedIn Outreach,One-time
+C2399,Duran LLC,Retail,Europe,2025-08-11,Industry Conference,Repeat
+C2400,Wilson-Jimenez,Real Estate,North America,2026-01-12,LinkedIn Outreach,One-time
+C2401,Thompson-James,Manufacturing,Asia Pacific,2024-06-28,Website Inquiry,Repeat
+C2402,"Hall, Hansen and Barnett",Technology,North America,2023-05-07,Webinar,Repeat
+C2403,Jones-Hensley,Retail,India,2025-02-15,Paid Ads,Repeat
+C2404,Graham Group,Retail,Asia Pacific,2025-12-17,Website Inquiry,One-time
+C2405,Atkins PLC,Technology,Europe,2024-04-20,LinkedIn Outreach,One-time
+C2406,Berry-Mckinney,Education,North America,2025-06-12,Partner Network,One-time
+C2407,Roberts-Sullivan,Energy,Europe,2025-11-11,Cold Email,Repeat
+C2408,Jackson-Meza,Manufacturing,Asia Pacific,2025-03-12,Website Inquiry,One-time
+C2409,Collier-Gillespie,Retail,Europe,2025-03-19,Industry Conference,Repeat
+C2410,Kim Inc,Media,Middle East,2024-11-02,Industry Conference,Repeat
+C2411,Graham Group,Technology,India,2025-09-03,Webinar,One-time
+C2412,"Miller, Harrell and Reese",Retail,Europe,2023-01-30,Partner Network,Repeat
+C2413,Cook and Sons,Manufacturing,Europe,2023-03-18,Paid Ads,One-time
+C2414,Dixon Inc,Technology,North America,2024-06-18,Website Inquiry,Repeat
+C2415,"Hicks, Bullock and Bailey",Real Estate,Asia Pacific,2023-11-24,Referral,One-time
+C2416,"Mullen, Brewer and Hernandez",Finance,Asia Pacific,2026-01-09,Partner Network,One-time
+C2417,Thomas and Sons,Manufacturing,Europe,2024-05-14,Webinar,One-time
+C2418,Morrison Ltd,Technology,North America,2024-09-17,Referral,Repeat
+C2419,Thompson Ltd,Energy,Latin America,2023-10-04,Industry Conference,Repeat
+C2420,Marshall-Elliott,Logistics,Latin America,2024-06-09,Website Inquiry,One-time
+C2421,"Cole, Glass and Cunningham",Logistics,Latin America,2025-02-19,Webinar,Repeat
